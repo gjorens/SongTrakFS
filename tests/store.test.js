@@ -132,3 +132,31 @@ test("the save time (at) survives a round trip and is absent when not given", as
   const back2=await freshStore().open(b2);
   assert.equal("at" in back2,false);
 });
+
+test("composite backend: writes reach both copies, reads come from the first", async()=>{
+  const S=freshStore();const a=S.memoryBackend(),c=S.memoryBackend();const errs=[];
+  await S.open(S.compositeBackend(a,c,e=>errs.push(e)));
+  await S.commit(lib());
+  assert.equal(Object.keys(a._map).length,5);
+  assert.equal(Object.keys(c._map).length,5);
+  assert.deepEqual(errs,[]);
+});
+
+test("composite backend: a failing second copy does not stop the first", async()=>{
+  const S=freshStore();const a=S.memoryBackend();
+  const bad={readAll:()=>[],write:()=>Promise.reject(new Error("denied"))};
+  const errs=[];
+  await S.open(S.compositeBackend(a,bad,e=>errs.push(e.message)));
+  await S.commit(lib());
+  assert.equal(Object.keys(a._map).length,5);
+  assert.deepEqual(errs,["denied"]);
+});
+
+test("size limit counts bytes: 500,000 two-byte characters are refused, 850,000 ASCII are accepted", async()=>{
+  const S=freshStore();const b=S.memoryBackend();await S.open(b);
+  const big=song("big");big.body="я".repeat(500000);       // 1,000,000 bytes
+  await assert.rejects(S.commit(lib({songs:[big]})),/bytes/);
+  const ok=song("ok");ok.body="a".repeat(850000);           // 850,000 bytes
+  await S.commit(lib({songs:[ok]}));
+  assert.equal(Object.keys(b._map).length,3);               // ok song + setlist + profile
+});

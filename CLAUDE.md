@@ -16,6 +16,9 @@ SongTrakFS is the Firebase version of SongTrak (a single-file web app for guitar
 - Offline: the app works offline and syncs later (Firestore offline persistence).
 - Remove the old `claude.use("db")` sync and its chunking code when the Store replaces it (done in v0.2).
 - From v0.3 the Store (IndexedDB `songtrakfs-store`) is the main copy. At start the newer of the Store and browser storage (`cc2`) is used, and the other is brought up to date. Browser storage is kept as a backup. The profile document holds the save time (`at`).
+- From v0.6 the cloud copy (Firestore `users/{uid}/...`, owner-only rules in `firestore.rules`) is written by the Store through `Store.compositeBackend`: IndexedDB first, then the cloud. Firebase loads only after sign-in, or at start when `songtrakfs-account` is set. At sign-in the newer copy (by `at`) wins. A start with the same `at` on both sides reads one profile document, not the whole library (Spark read quota).
+- `GIS_CLIENT_ID` in index.html must hold the Firebase web client ID (Authentication > Sign-in method > Google > Web SDK configuration). Empty means sign-in shows a setup message.
+- Rules tests (`tests/firestore-rules/rules.test.mjs`, `npm run test:rules`) need the Firestore emulator and Java on a developer machine.
 - Browser tests: `tests/shadow-copy-test.py` and `tests/startup-browser-test.py` (the second needs your own library file, which is never stored in the repo).
 
 ## Conventions
