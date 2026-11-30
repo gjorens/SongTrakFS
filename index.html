@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<!-- SongTrak: merged with live version, adds key detection and chords-above-lyrics -->
+<!-- SongTrakFS: merged with live version, adds key detection and chords-above-lyrics -->
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="SongTrak"><meta name="theme-color" content="#0d1b24"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png">
-<title>SongTrak</title>
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="SongTrakFS"><meta name="theme-color" content="#0d1b24"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png">
+<title>SongTrakFS</title>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#eceef5;--panel:#fff;--ink:#1a1f33;--mute:#5a6283;--chord:#0b7f8c;--chordc:#cf4f08;--onacc:#fff;--glow:rgba(11,127,140,.2);--line:#d4d8e8;--sel:#d6edf0;--songbg:#dcf2e8;--listbg:#ebe2fa;--setbg:#fbe6c8;box-sizing:border-box;padding-top:calc(env(safe-area-inset-top,0px) + var(--st,0px));padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -706,7 +706,7 @@ body.dr.tabs-collapsed:not(.playing):not(.editing) .app{padding-right:var(--g)}
 <symbol id="i-pause" viewBox="0 0 24 24"><rect x="14" y="3" width="5" height="18" rx="1" /><rect x="5" y="3" width="5" height="18" rx="1" /></symbol>
 <symbol id="i-folder" viewBox="0 0 24 24"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z" /></symbol><symbol id="i-play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></symbol><symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7" /> <path d="M19 12H5" /></symbol><symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7" /> <path d="M12 19V5" /></symbol><symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14" /> <path d="m19 12-7 7-7-7" /></symbol><symbol id="i-maximize" viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v3" /> <path d="M21 8V5a2 2 0 0 0-2-2h-3" /> <path d="M3 16v3a2 2 0 0 0 2 2h3" /> <path d="M16 21h3a2 2 0 0 0 2-2v-3" /></symbol><symbol id="i-circle-question-mark" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /> <path d="M9 9.5a3 2.5 0 016 0c0 2-2 2-3 3.5" /> <path d="M12 17h.01" /></symbol><symbol id="i-settings" viewBox="0 0 24 24"><path d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915" /> <circle cx="12" cy="12" r="3" /></symbol><symbol id="i-list-music" viewBox="0 0 24 24"><path d="M16 5H3" /> <path d="M11 12H3" /> <path d="M11 19H3" /> <path d="M21 16V5" /> <circle cx="18" cy="16" r="3" /></symbol><symbol id="i-undo-2" viewBox="0 0 24 24"><path d="M9 14 4 9l5-5" /> <path d="M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5a5.5 5.5 0 0 1-5.5 5.5H11" /></symbol><symbol id="i-redo-2" viewBox="0 0 24 24"><path d="m15 14 5-5-5-5" /> <path d="M20 9H9.5A5.5 5.5 0 0 0 4 14.5A5.5 5.5 0 0 0 9.5 20H13" /></symbol><symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18" /> <path d="m6 6 12 12" /></symbol></defs></svg><div class="fbanner" id="fbanner" role="status" hidden><span id="fbtxt"></span><button class="btn main" id="fbsave" type="button">Back up now</button></div><div id="fbtop"></div><div class="app">
 <aside><div id="lsplit" role="separator" aria-orientation="vertical" aria-label="Drag to change the width of the left panel. Double tap to reset." title="Drag to resize. Double tap to reset."></div>
- <h1><svg viewBox="0 0 512 512" width="30" height="30" aria-hidden="true"><defs><linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff5a4f"/><stop offset=".55" stop-color="#ff8a3d"/><stop offset="1" stop-color="#ffb52e"/></linearGradient></defs><rect width="512" height="512" rx="104" fill="url(#lg1)"/><g transform="translate(256 256) scale(1.1) translate(-285 -262)" stroke-linejoin="round" stroke-width="16"><path d="M457.5 153.3 453.0 148.1C438.8 172.2 437.1 174.0 424.7 174.0L402.9 173.3L335.0 170.5C274.6 170.5 229.8 203.3 229.8 247.5C229.8 258.5 232.2 268.2 238.4 280.2L264.3 263.3C257.7 246.4 256.3 241.2 256.3 231.6C256.3 212.3 265.3 197.4 282.2 189.5C290.8 185.4 303.6 183.6 321.9 183.6C329.1 183.6 336.0 184.0 353.3 185.4L325.3 297.8C312.9 348.5 306.4 357.2 277.0 358.5L264.9 372.0C348.1 372.0 353.3 371.3 381.2 355.8L381.9 353.0C366.7 355.1 344.6 356.5 326.0 356.5L310.1 355.8C336.7 333.4 345.3 320.9 351.2 294.7L378.1 186.7C423.3 190.5 423.6 190.5 430.5 190.5C446.8 190.5 449.2 187.4 457.5 153.3Z" fill="#fff4de" stroke="#fff4de"/><path d="M278.5 312.1C278.5 296.8 272.5 288.9 244.8 267.1C217.4 245.8 212.9 239.4 212.9 223.2C212.9 198.9 231.2 177.9 253.4 177.9C269.1 177.9 274.8 184.6 278.9 208.6L303.6 191.0C301.4 170.4 290.1 160.2 270.2 160.2C231.6 160.2 187.8 203.0 187.8 240.1C187.8 257.0 195.6 269.4 217.4 286.2C242.9 306.5 249.6 316.6 249.6 333.9C249.6 363.1 221.5 389.0 188.9 389.0C172.8 389.0 156.2 381.9 146.1 370.6C138.2 362.0 135.2 354.1 132.2 337.6L126.2 341.8L109.8 380.8C122.9 398.4 140.5 406.6 164.9 406.6C222.2 406.6 278.5 359.8 278.5 312.1Z" fill="#10263a" stroke="#10263a" opacity=".9"/></g></svg>SongTrak<small class="ver" id="ver" title="App version">v0.3 · 29 Nov</small></h1>
+ <h1><svg viewBox="0 0 512 512" width="30" height="30" aria-hidden="true"><defs><linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff5a4f"/><stop offset=".55" stop-color="#ff8a3d"/><stop offset="1" stop-color="#ffb52e"/></linearGradient></defs><rect width="512" height="512" rx="104" fill="url(#lg1)"/><g transform="translate(256 256) scale(1.1) translate(-285 -262)" stroke-linejoin="round" stroke-width="16"><path d="M457.5 153.3 453.0 148.1C438.8 172.2 437.1 174.0 424.7 174.0L402.9 173.3L335.0 170.5C274.6 170.5 229.8 203.3 229.8 247.5C229.8 258.5 232.2 268.2 238.4 280.2L264.3 263.3C257.7 246.4 256.3 241.2 256.3 231.6C256.3 212.3 265.3 197.4 282.2 189.5C290.8 185.4 303.6 183.6 321.9 183.6C329.1 183.6 336.0 184.0 353.3 185.4L325.3 297.8C312.9 348.5 306.4 357.2 277.0 358.5L264.9 372.0C348.1 372.0 353.3 371.3 381.2 355.8L381.9 353.0C366.7 355.1 344.6 356.5 326.0 356.5L310.1 355.8C336.7 333.4 345.3 320.9 351.2 294.7L378.1 186.7C423.3 190.5 423.6 190.5 430.5 190.5C446.8 190.5 449.2 187.4 457.5 153.3Z" fill="#fff4de" stroke="#fff4de"/><path d="M278.5 312.1C278.5 296.8 272.5 288.9 244.8 267.1C217.4 245.8 212.9 239.4 212.9 223.2C212.9 198.9 231.2 177.9 253.4 177.9C269.1 177.9 274.8 184.6 278.9 208.6L303.6 191.0C301.4 170.4 290.1 160.2 270.2 160.2C231.6 160.2 187.8 203.0 187.8 240.1C187.8 257.0 195.6 269.4 217.4 286.2C242.9 306.5 249.6 316.6 249.6 333.9C249.6 363.1 221.5 389.0 188.9 389.0C172.8 389.0 156.2 381.9 146.1 370.6C138.2 362.0 135.2 354.1 132.2 337.6L126.2 341.8L109.8 380.8C122.9 398.4 140.5 406.6 164.9 406.6C222.2 406.6 278.5 359.8 278.5 312.1Z" fill="#10263a" stroke="#10263a" opacity=".9"/></g></svg>SongTrakFS<small class="ver" id="ver" title="App version">v0.4 · 29 Nov</small></h1>
  <div class="tabs gears"><button id="hback" class="gear" aria-label="Back one step" title="Back"><svg class="ic" aria-hidden="true"><use href="#i-chevron-left"/></svg></button><button id="hnav" class="gear" aria-label="History list" title="History list"><svg class="ic" aria-hidden="true"><use href="#i-pocket-watch"/></svg></button><button id="hfwd" class="gear" aria-label="Forward one step" title="Forward"><svg class="ic" aria-hidden="true"><use href="#i-chevron-right"/></svg></button><button id="fsbtn" class="gear" aria-label="Full screen" title="Full screen" hidden><svg class="ic" aria-hidden="true"><use href="#i-maximize"/></svg></button><button id="helpbtn" class="gear" aria-label="Getting started" title="Getting started"><svg class="ic" aria-hidden="true"><use href="#i-circle-question-mark"/></svg></button><button id="setbtn" class="gear" aria-label="Settings" title="Settings"><svg class="ic" aria-hidden="true"><use href="#i-settings"/></svg></button></div>
  <div class="tools" id="sortrow"><span class="sortgrp"><span class="sdir"><button type="button" id="sup" class="on" aria-label="Sort ascending" aria-pressed="true" title="Ascending: A to Z, oldest first"><svg class="ic" aria-hidden="true"><use href="#i-arrow-up"/></svg></button><button type="button" id="sdn" aria-label="Sort descending" aria-pressed="false" title="Descending: Z to A, newest first"><svg class="ic" aria-hidden="true"><use href="#i-arrow-down"/></svg></button></span><select id="sort" aria-label="Sort songs"><option value="title">Title</option><option value="artist">Artist</option><option value="added">Date added</option><option value="set" hidden disabled>Set order</option></select></span><button class="btn" id="locate" title="Scroll to the song you are viewing" aria-label="Scroll to current song"><svg class="ic" aria-hidden="true"><use href="#i-chevrons-right-left"/></svg></button></div>
  <div class="frow" id="frow"><select id="fst" aria-label="Filter by style"></select><select id="fmd" aria-label="Filter by mood"></select><select id="fkw" aria-label="Filter by keyword"></select><select id="fsr" aria-label="Filter by star"></select></div>
@@ -823,10 +823,10 @@ body.dr.tabs-collapsed:not(.playing):not(.editing) .app{padding-right:var(--g)}
 <fieldset class="slbox setg"><legend>Play mode</legend>
 <p class="status">Choose which tabs appear on the right edge of the screen (in View and in Play).</p><label class="kt"><input type="checkbox" id="stab-drums" data-tab="drums"> Drums tab</label><label class="kt"><input type="checkbox" id="slp"> Loops tab (under development)</label><label class="kt"><input type="checkbox" id="stab-mix" data-tab="mix"> Mixer tab (under development)</label><label class="kt"><input type="checkbox" id="stab-fx" data-tab="fx"> Pedals tab (under development)</label><label class="kt"><input type="checkbox" id="stab-tuner" data-tab="tuner"> Tuner tab</label><label class="kt"><input type="checkbox" id="stab-key" data-tab="key"> Key tab</label><label class="kt"><input type="checkbox" id="stab-chords" data-tab="chords"> Chords tab</label><label class="kt"><input type="checkbox" id="stab-jam" data-tab="jam"> Jam tab</label><div id="ulbox" class="ulbox"><input type="text" id="ulcode" placeholder="Unlock code" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="Unlock code"><button class="btn" id="ulbtn" type="button">Unlock for testing only</button><button class="btn" id="ullock" type="button" hidden>Lock again</button><p class="status" id="ulmsg"></p></div>
 <p class="status">Tab order: press and drag a tab by its dots to move it. The top of the list is the top of the Play screen.</p><div id="tabord" role="list"></div><button class="btn" id="tabordreset" type="button">Reset order</button>
-<label class="kt"><input type="checkbox" id="swp"> Swipe left to open Play, swipe right to leave it</label><label class="kt"><input type="checkbox" id="dbl"> Double-tap a song in the list to open it in Play</label><label class="kt">When Play opens, show: <select id="opentab" aria-label="Tab to open when Play opens"><option value="">No tab</option><option value="drums">Drums</option><option value="loops">Loops</option><option value="mix">Mixer</option><option value="fx">Pedals</option><option value="tuner">Tuner</option><option value="key">Key</option><option value="chords">Chords</option><option value="jam">Jam</option></select></label><label class="kt">Fold the tabs away on a phone or portrait tablet: <select id="tabfold" aria-label="Fold the Play tabs away on small screens"><option value="2">2 seconds after the last drawer closes</option><option value="5">5 seconds after the last drawer closes</option><option value="0">Never</option></select></label><label class="kt">The music-note button in Play opens: <select id="ytmode" aria-label="What the music-note button opens"><option value="">The small player in SongTrak</option><option value="app">The YouTube Music app</option></select></label></fieldset>
+<label class="kt"><input type="checkbox" id="swp"> Swipe left to open Play, swipe right to leave it</label><label class="kt"><input type="checkbox" id="dbl"> Double-tap a song in the list to open it in Play</label><label class="kt">When Play opens, show: <select id="opentab" aria-label="Tab to open when Play opens"><option value="">No tab</option><option value="drums">Drums</option><option value="loops">Loops</option><option value="mix">Mixer</option><option value="fx">Pedals</option><option value="tuner">Tuner</option><option value="key">Key</option><option value="chords">Chords</option><option value="jam">Jam</option></select></label><label class="kt">Fold the tabs away on a phone or portrait tablet: <select id="tabfold" aria-label="Fold the Play tabs away on small screens"><option value="2">2 seconds after the last drawer closes</option><option value="5">5 seconds after the last drawer closes</option><option value="0">Never</option></select></label><label class="kt">The music-note button in Play opens: <select id="ytmode" aria-label="What the music-note button opens"><option value="">The small player in SongTrakFS</option><option value="app">The YouTube Music app</option></select></label></fieldset>
 <fieldset class="slbox setg"><legend>You</legend>
 <label>Your name <input type="text" id="uname" class="sz" autocomplete="name" placeholder="Used as the artist on songs you generate" aria-label="Your name"></label></fieldset>
-<fieldset class="slbox setg"><legend>Screen</legend><label class="chkl"><input type="checkbox" id="awake"><span><b>Keep the screen awake while SongTrak is open</b><small>Stops the iPad dimming and locking while you read a song. It uses a little more battery.</small></span></label><p class="status" id="awakest" role="status"></p><label class="chkl"><input type="checkbox" id="resume"><span><b>At startup, resume previous session</b><small>When SongTrak opens, it goes back to the song, setlist, sort and filters you last had open, and scrolls the song list to it. Untick to always start fresh.</small></span></label><label class="chkl"><input type="checkbox" id="usagec"><span><b>Send an anonymous usage count</b><small>Tells the makers that this device installed SongTrak and keeps using it. No songs, names or other data are sent. Untick to switch it off.</small></span></label></fieldset>
+<fieldset class="slbox setg"><legend>Screen</legend><label class="chkl"><input type="checkbox" id="awake"><span><b>Keep the screen awake while SongTrakFS is open</b><small>Stops the iPad dimming and locking while you read a song. It uses a little more battery.</small></span></label><p class="status" id="awakest" role="status"></p><label class="chkl"><input type="checkbox" id="resume"><span><b>At startup, resume previous session</b><small>When SongTrakFS opens, it goes back to the song, setlist, sort and filters you last had open, and scrolls the song list to it. Untick to always start fresh.</small></span></label><label class="chkl"><input type="checkbox" id="usagec"><span><b>Send an anonymous usage count</b><small>Tells the makers that this device installed SongTrakFS and keeps using it. No songs, names or other data are sent. Untick to switch it off.</small></span></label></fieldset>
 <button id="jamopen" type="button" hidden>Jam session…</button><button id="scrcopy" type="button" hidden>Copy app screen to clipboard</button>
 <p class="status">These settings apply to the whole app on this device, not to a single song.</p>
 </div></div>
@@ -841,9 +841,9 @@ body.dr.tabs-collapsed:not(.playing):not(.editing) .app{padding-right:var(--g)}
 .hlp .hmb{padding:0 0 8px 10px}.hlp .htb{padding:0 0 8px 8px}.hlp .htop .htop{margin-left:4px}
 .hlp details.htop{border-top:1px dashed var(--line)}
 </style>
-<div id="help" class="ov" role="dialog" aria-modal="true"><div class="box"><div class="tnh"><b>Getting started with SongTrak</b><button class="btn" id="helpclose" type="button">✕ Exit</button></div>
+<div id="help" class="ov" role="dialog" aria-modal="true"><div class="box"><div class="tnh"><b>Getting started with SongTrakFS</b><button class="btn" id="helpclose" type="button">✕ Exit</button></div>
 <div class="hlp">
-<details class="hmaj"><summary>SongTrak features</summary><div class="hmb">
+<details class="hmaj"><summary>SongTrakFS features</summary><div class="hmb">
 <ul>
 <li>Use it full screen on iPad or iPhone, installed on your Home Screen</li>
 <li>Back up your songs, move them between devices, and recover deleted ones</li>
@@ -882,10 +882,10 @@ body.dr.tabs-collapsed:not(.playing):not(.editing) .app{padding-right:var(--g)}
 <details class="htop"><summary>Full screen on iPad</summary><div class="htb">
 <ul>
 <li>The ⛶ button at the top switches to full screen when your browser allows it.</li>
-<li>For the best result, open SongTrak in Safari, tap Share, choose <b>Add to Home Screen</b>, and launch it from that icon. It then runs full screen with no browser bars.</li>
+<li>For the best result, open SongTrakFS in Safari, tap Share, choose <b>Add to Home Screen</b>, and launch it from that icon. It then runs full screen with no browser bars.</li>
 </ul>
 <details class="hmore"><summary>More info…</summary><div class="hm"><ul>
-<li>Added to the Home Screen, SongTrak runs as its own app and works without internet once it has loaded.</li>
+<li>Added to the Home Screen, SongTrakFS runs as its own app and works without internet once it has loaded.</li>
 <li>Each time you open it with internet it looks for a newer copy, and otherwise it uses the saved one.</li>
 <li>The version number beside the name shows which copy you have.</li>
 </ul></div></details>
@@ -907,8 +907,8 @@ body.dr.tabs-collapsed:not(.playing):not(.editing) .app{padding-right:var(--g)}
 <ul>
 <li><b>Save settings file</b> keeps your pedal chains, Mixer and drum levels, and your display and Play settings. They are not in the songs backup. Recorded loops are not included.</li>
 <li>Each device has a name (tap <b>This device</b>). The name is in the file name and inside the file, so you can tell which device a file came from.</li>
-<li><b>Open settings file</b> restores them. SongTrak warns if the file came from a different device, and you can restore everything or only the pedal chains, Mixer and drum levels.</li>
-<li>On a new device or browser SongTrak offers to restore your songs file and settings file when it starts. Choose either one or both, or tap <b>Not now</b>.</li>
+<li><b>Open settings file</b> restores them. SongTrakFS warns if the file came from a different device, and you can restore everything or only the pedal chains, Mixer and drum levels.</li>
+<li>On a new device or browser SongTrakFS offers to restore your songs file and settings file when it starts. Choose either one or both, or tap <b>Not now</b>.</li>
 <li><b>Copy settings as text</b> works like Copy songs as text, for when the file list is not working.</li>
 </ul>
 <h5>Moving songs to another device</h5>
@@ -969,10 +969,10 @@ body.dr.tabs-collapsed:not(.playing):not(.editing) .app{padding-right:var(--g)}
 <li><b>Recover songs</b> (under File &gt; Restore) keeps a log of repairs, up to three automatic backups of your library, and any damaged copy that could not be read, so nothing is lost silently.</li>
 </ul>
 <details class="hmore"><summary>More info…</summary><div class="hm"><ul>
-<li>Your songs are stored in SongTrak’s own storage on this device, not in iCloud and not on a server.</li>
+<li>Your songs are stored in SongTrakFS’s own storage on this device, not in iCloud and not on a server.</li>
 <li>Clearing the browser’s website data, or removing the app, can erase them, so a backup file is your real safety net.</li>
 <li>A backup file is plain text holding your songs, setlists, saved patterns and fills. Recorded loops are kept separately on this device and are <b>not</b> in it.</li>
-<li>SongTrak also keeps up to three automatic copies inside the app before risky actions such as a restore or a delete. You can find them under <b>Recover songs</b>, then <b>Backups…</b>. They live in the same storage, so they do not protect you if that storage is cleared.</li>
+<li>SongTrakFS also keeps up to three automatic copies inside the app before risky actions such as a restore or a delete. You can find them under <b>Recover songs</b>, then <b>Backups…</b>. They live in the same storage, so they do not protect you if that storage is cleared.</li>
 <li>Recover songs keeps a log of repairs (the latest 100), up to three automatic backups, and any damaged copy that could not be read.</li>
 <li>Damaged copies are never deleted automatically.</li>
 </ul></div></details>
@@ -1027,7 +1027,7 @@ body.dr.tabs-collapsed:not(.playing):not(.editing) .app{padding-right:var(--g)}
 <li><b>Stars</b>: give a song one or more coloured stars (gold, blue, red, green) in the song editor, or on many songs at once with <b>Share</b> &gt; <b>Select songs…</b> then <b>Stars…</b>, which asks which colours to add (tick them, then OK) to the ticked songs. It stays greyed out until you tick a song. Stars show left of the title, one column per colour. The star filter lets you tick several colours at once (songs with any of them). Four small star buttons beside <b>Current</b> turn a colour on or off for the song you are viewing. The star filter (right of the keyword filter) shows one colour or songs with no star. What each colour means is up to you: type it in <b>Settings &gt; Song list</b>.</li>
 <li>Sort by title, artist, date added and more. A leading "The" is ignored when sorting, and so are apostrophes, commas, hyphens and slashes (AC/DC sorts as ACDC). Sorted by artist or date added, each artist or date is shown once as a heading above its songs.</li>
 <li>The <b>Songs ▾</b> menu switches between All Songs and any setlist.</li>
-<li>On a wide screen, drag the thin bar on the right edge of the left panel to make it wider or narrower. Double tap it to go back to the normal width. SongTrak remembers the width on this device.</li>
+<li>On a wide screen, drag the thin bar on the right edge of the left panel to make it wider or narrower. Double tap it to go back to the normal width. SongTrakFS remembers the width on this device.</li>
 </ul>
 <details class="hmore"><summary>More info…</summary><div class="hm"><ul>
 <li>Search looks at the title, artist, style, mood and keywords. Settings &gt; Song list &gt; <b>Search looks in</b> can add the words of the song (chords are skipped).</li><li>Type a word or a phrase. The letters must appear together in that order, so “hello world” finds “Hello world” but not “Hello, world”. Capitals and extra spaces do not matter.</li>
@@ -1065,7 +1065,7 @@ body.dr.tabs-collapsed:not(.playing):not(.editing) .app{padding-right:var(--g)}
 </ul>
 <details class="hmore"><summary>More info…</summary><div class="hm"><ul>
 <li>A setlist is a named list of songs in an order you choose, and one song can be in several setlists.</li>
-<li>In the Manage view, drag the thin bar between two columns to change their widths (double-click or double-tap a bar to reset). SongTrak remembers the widths on this device.</li>
+<li>In the Manage view, drag the thin bar between two columns to change their widths (double-click or double-tap a bar to reset). SongTrakFS remembers the widths on this device.</li>
 <li>The right-hand column has an A–Z strip: touch or drag along it to jump to songs starting with that letter.</li>
 <li>Setlists are saved in your library, so they are in your backups, and a shared setlist file carries all its songs.</li>
 </ul></div></details>
@@ -1111,7 +1111,7 @@ body.dr.tabs-collapsed:not(.playing):not(.editing) .app{padding-right:var(--g)}
 </ul>
 <details class="hmore"><summary>More info…</summary><div class="hm"><ul>
 <li>A song is plain text in a ChordPro-style format: a few <code>{key: value}</code> lines at the top (title, artist, key and so on), then the lyrics with chords in square brackets and section names starting with <code>#</code>.</li>
-<li>If you paste a chart from a chord website, where the chords sit on their own line above the words, or sections are marked like <code>[Verse 1]</code>, SongTrak converts it for you.</li>
+<li>If you paste a chart from a chord website, where the chords sit on their own line above the words, or sections are marked like <code>[Verse 1]</code>, SongTrakFS converts it for you.</li>
 <li>Those websites usually do not copy the song name and artist, so type them in.</li>
 </ul></div></details>
 
@@ -1119,7 +1119,7 @@ body.dr.tabs-collapsed:not(.playing):not(.editing) .app{padding-right:var(--g)}
 <details class="htop"><summary>Import</summary><div class="htb">
 <ul>
 <li><b>Import</b> accepts text from the clipboard, one or more files, or a whole folder.</li>
-<li>It reads ChordPro (.pro, .cho, .crd, .chopro), .onsong and .txt files, SongTrak files, and backup files from another chord sheet app (.backup).</li>
+<li>It reads ChordPro (.pro, .cho, .crd, .chopro), .onsong and .txt files, SongTrakFS files, and backup files from another chord sheet app (.backup).</li>
 <li>A zip of text files imports as one song per file.</li>
 <li><b>N.C.</b> (no chord) is read as a chord on a chord line, and stays unchanged when you transpose. The words (no chords) on a chord line are also read as N.C.</li>
 <li>The editor <b>Paste</b> button converts pasted chord sheets the same way as pasting into the text box: <b>[Intro]</b> lines become section headings.</li>
@@ -1129,9 +1129,9 @@ body.dr.tabs-collapsed:not(.playing):not(.editing) .app{padding-right:var(--g)}
 <li>When you import several songs, the app asks you to confirm first.</li>
 </ul>
 <details class="hmore"><summary>More info…</summary><div class="hm"><ul>
-<li>Importing adds songs. If a song has the same name as one you already have, SongTrak asks what to do: keep both, update yours with the version in the file, or keep yours and skip the new one.</li>
+<li>Importing adds songs. If a song has the same name as one you already have, SongTrakFS asks what to do: keep both, update yours with the version in the file, or keep yours and skip the new one.</li>
 <li>For a file with many songs you are asked once for the whole file (or choose “Ask me for each song”), not once per song.</li>
-<li>A SongTrak <b>backup file</b> is different: <b>Open backup file</b> replaces everything and asks you to confirm first.</li>
+<li>A SongTrakFS <b>backup file</b> is different: <b>Open backup file</b> replaces everything and asks you to confirm first.</li>
 <li>If your device will not let you pick a file, copy the text and use <b>From clipboard</b>, or drag the file onto the page in Split View.</li>
 </ul></div></details>
 
@@ -1145,7 +1145,7 @@ body.dr.tabs-collapsed:not(.playing):not(.editing) .app{padding-right:var(--g)}
 <details class="hmore"><summary>More info…</summary><div class="hm"><ul>
 <li>These links open a search in a new tab.</li>
 <li>The song title and artist are also copied to the clipboard first. If a website sends you to its app (on an iPhone, a chord chart site can send you to the App Store) and the app does not carry your search over, tap its search box and paste.</li>
-<li>SongTrak does not connect to those websites and cannot see your accounts there.</li>
+<li>SongTrakFS does not connect to those websites and cannot see your accounts there.</li>
 <li>Copy the chart you find, then use <b>Import</b>, then <b>From clipboard</b>.</li>
 </ul></div></details>
 </div></details>
@@ -1153,12 +1153,12 @@ body.dr.tabs-collapsed:not(.playing):not(.editing) .app{padding-right:var(--g)}
 <ul>
 <li><b>Share</b> opens the iPad Share sheet, where you can email, message, WhatsApp, print or tap <b>Save to Files</b>. On a computer, Share ▾ shows a menu instead.</li>
 <li>The Share menu also has <b>Copy to clipboard</b>, which copies the song text so you can paste it into a message.</li>
-<li>The song is always sent with its key, capo and details, so another SongTrak user gets everything.</li>
+<li>The song is always sent with its key, capo and details, so another SongTrakFS user gets everything.</li>
 <li>Setlists share the same way, with every song included in one file.</li>
 <li>If an imported song has the same name as one you already have, you can keep both.</li>
 </ul>
 <details class="hmore"><summary>More info…</summary><div class="hm"><ul>
-<li>The file is plain text in SongTrak’s ChordPro-style format.</li>
+<li>The file is plain text in SongTrakFS’s ChordPro-style format.</li>
 <li>It carries the title, artist, key, capo, style, mood, keywords, tuning, scroll speed, beat and chords, and the names of the setlists it is in.</li>
 <li>A setlist file holds every song in the setlist.</li>
 <li>The Share sheet belongs to the iPad, so what it offers (Mail, Messages, AirDrop, Files and so on) depends on the apps you have installed.</li>
@@ -1171,7 +1171,7 @@ body.dr.tabs-collapsed:not(.playing):not(.editing) .app{padding-right:var(--g)}
 <h5>Finding the key</h5>
 <ul>
 <li>While adding or editing a song, tap <b>Detect key</b> next to Original Key.</li>
-<li>SongTrak looks at all the chords and asks which of the 24 possible keys (12 major and 12 minor) fits them best.</li>
+<li>SongTrakFS looks at all the chords and asks which of the 24 possible keys (12 major and 12 minor) fits them best.</li>
 <li>A key fits when the song uses the chords that belong to it (for example G, Am, Bm, C, D, Em and F♯dim in G major) and starts and ends on that key’s home chord.</li>
 <li>It shows its best guess and two other possibilities, and says “close call” when it is not sure.</li>
 <li>A song that changes key partway can fool it, so always check the result.</li>
@@ -1197,7 +1197,7 @@ body.dr.tabs-collapsed:not(.playing):not(.editing) .app{padding-right:var(--g)}
 </ul>
 <h5>Import</h5>
 <ul>
-<li>SongTrak reads <code>{key}</code>, <code>{capo}</code>, <code>{mkey}</code> and <code>{mkr}</code> when they are there.</li>
+<li>SongTrakFS reads <code>{key}</code>, <code>{capo}</code>, <code>{mkey}</code> and <code>{mkr}</code> when they are there.</li>
 <li>If the file has no key, it detects one from the chords.</li>
 <li>If the song is already in your library you are asked whether to update it (its key, capo and My Key are then replaced by the file’s) or keep both.</li>
 </ul>
@@ -1250,7 +1250,7 @@ body.dr.tabs-collapsed:not(.playing):not(.editing) .app{padding-right:var(--g)}
 <li><b>Settings &gt; Song list &gt; Identify duplicate songs</b> finds songs with the same title and artist and opens Select showing only those. The newest copy of each is not ticked; the older copies are ticked. Songs that shared the same internal id (an old import bug) are given their own id first. Check them, then tap <b>Delete</b> (a backup is taken first, and you can undo).</li>
 <li>While Select is on, the screen shows only the search box, your songs and a bar at the bottom (count, All shown, None, Export, Delete and Exit select). The count shows how many of the songs on screen are ticked.</li>
 <li><b>Delete</b> them together, or <b>Export</b> them as a zip or as one text file, to share by email, AirDrop or Files.</li>
-<li>The Export box has an <b>Include song data</b> tick box. Ticked, each song keeps its key, capo, beat, tags and setlists for other SongTrak users. Unticked gives plain ChordPro text for other apps. SongTrak remembers your choice.</li>
+<li>The Export box has an <b>Include song data</b> tick box. Ticked, each song keeps its key, capo, beat, tags and setlists for other SongTrakFS users. Unticked gives plain ChordPro text for other apps. SongTrakFS remembers your choice.</li>
 </ul>
 <h5>Start again from nothing</h5>
 <ul>
@@ -1290,7 +1290,7 @@ body.dr.tabs-collapsed:not(.playing):not(.editing) .app{padding-right:var(--g)}
 <li>Coloured tabs on the right edge slide out drawers: Drums, Key, Chords, Jam and Tuner. Loops, Pedals and Mixer are under development and switched off (see Future, Roadmap).</li>
 <li>Each drawer is split into coloured boxes with a small heading (for example Tuning, Microphone, Pitch), so you can find a group of controls at a glance.</li>
 <li>Tap a tab again to close its drawer, or tap anywhere outside an open drawer.</li>
-<li>In ⚙ Settings, under <b>Play mode</b>, you can untick tabs you do not use, drag them into any order, and choose which tab opens by itself when Play starts (for example Key). SongTrak remembers this on this device.</li>
+<li>In ⚙ Settings, under <b>Play mode</b>, you can untick tabs you do not use, drag them into any order, and choose which tab opens by itself when Play starts (for example Key). SongTrakFS remembers this on this device.</li>
 </ul>
 <h5>Tabs fold away</h5>
 <ul>
@@ -1305,7 +1305,7 @@ body.dr.tabs-collapsed:not(.playing):not(.editing) .app{padding-right:var(--g)}
 <ul>
 <li>When you change the key or capo, the Key tab shows a yellow dot. The <b>Save</b> and <b>Discard</b> box stays in place at the top of the drawer (grey until you change something).</li>
 <li><b>Original key</b>: fix it when the song's key is wrong. The chords are not changed.</li>
-<li><b>Preferred singing key</b>: the key you sing in. You choose it with − and +, and SongTrak never changes it by itself.</li>
+<li><b>Preferred singing key</b>: the key you sing in. You choose it with − and +, and SongTrakFS never changes it by itself.</li>
 <li><b>Preferred chording key</b> and <b>Capo position</b> work as a pair: the chording key plus the capo gives the singing key. Change one and the other moves, and the chords are rewritten to match.</li>
 <li>If you change the singing key, the capo stays and the chords move to the new key.</li>
 <li><b>Rewrite the chords</b>: tick it to set the capo to 0 and write the chords in the singing key. Untick it to go back to the original chord shapes, with the capo that gives your singing key.</li>
@@ -1394,7 +1394,7 @@ body.dr.tabs-collapsed:not(.playing):not(.editing) .app{padding-right:var(--g)}
 </ul>
 <h5>Beat length</h5>
 <ul>
-<li>The <b>Beat length</b> row sets 1 to 4 bars (new beats start at 4 bars), with a tab for each bar.</li><li>Choosing fewer bars removes the later bars. If they differ from the bars you keep, SongTrak offers to save the longer beat in <b>My patterns</b> first, and shows an <b>Undo</b> button for about 30 seconds.</li>
+<li>The <b>Beat length</b> row sets 1 to 4 bars (new beats start at 4 bars), with a tab for each bar.</li><li>Choosing fewer bars removes the later bars. If they differ from the bars you keep, SongTrakFS offers to save the longer beat in <b>My patterns</b> first, and shows an <b>Undo</b> button for about 30 seconds.</li>
 </ul>
 <h5>Turnaround and fills</h5>
 <ul>
@@ -1440,28 +1440,28 @@ body.dr.tabs-collapsed:not(.playing):not(.editing) .app{padding-right:var(--g)}
 <li>The link is kept with the song, in the library file and in song text. It is for your reference: the Play bar still plays only the YouTube link.</li>
 </ul>
 <h5>Save a link</h5>
-<ul><li><b>Quicker, with a Shortcut:</b> in YouTube Music tap Share, then your Shortcut. It copies the link. Open SongTrak, open the song, then use <b>Import</b> and <b>From clipboard</b>: it recognises the link and saves it with the song. See More info, Make the Shortcut, for the steps.</li><li>Open the song editor and find the <b>YouTube link</b> box.</li><li>Tap <b>Find on YouTube Music</b>. It opens a search for the title and artist.</li><li>Choose the song there, tap Share, then Copy link. Come back and tap <b>Paste</b>, then <b>Save song</b>.</li></ul>
+<ul><li><b>Quicker, with a Shortcut:</b> in YouTube Music tap Share, then your Shortcut. It copies the link. Open SongTrakFS, open the song, then use <b>Import</b> and <b>From clipboard</b>: it recognises the link and saves it with the song. See More info, Make the Shortcut, for the steps.</li><li>Open the song editor and find the <b>YouTube link</b> box.</li><li>Tap <b>Find on YouTube Music</b>. It opens a search for the title and artist.</li><li>Choose the song there, tap Share, then Copy link. Come back and tap <b>Paste</b>, then <b>Save song</b>.</li></ul>
 <h5>Play it</h5>
 <ul><li>In Play, the music-note button next to the speaker opens a small player. It is grey when the song has no link.</li><li>Drag the top bar to move it. You can drag it off the right edge so it does not cover the lyrics; the music keeps playing and a small strip stays at the edge to drag it back. Drag the corner to resize it. The <b>+</b>/<b>−</b> button jumps between small and large.</li><li>The slider changes the video volume. Some iPads ignore it, so use the device volume there.</li><li>It stays on top until you tap <b>✕</b>, change song or leave Play.</li><li>Have YouTube Premium? In <b>Settings &gt; Play mode</b>, set <b>The music-note button in Play opens</b> to <b>The YouTube Music app</b>. The button then opens the song in that app, where you are signed in and there are no ads.</li></ul>
 
 <details class="hmore"><summary>More info…</summary><div class="hm"><ul>
 <li>These links open a search in a new tab.</li>
 <li>The song title and artist are also copied to the clipboard first. If a website sends you to its app (on an iPhone, a chord chart site can send you to the App Store) and the app does not carry your search over, tap its search box and paste.</li>
-<li>SongTrak does not connect to those websites and cannot see your accounts there.</li>
-<li><b>Make the Shortcut</b> (once on each device). One Shortcut handles both a YouTube Music link and an Ultimate Guitar chord sheet: it looks at what you shared and copies the right thing to the clipboard. It never opens a web page, so you stay in the SongTrak app on your Home Screen. You build it in the <b>Shortcuts</b> app (the purple and pink app; if it is missing, install it free from the App Store). Every action is found the same way: open the action list, tap its search box, type the name given in brackets and tap the matching result.<ol>
-<li><b>Start a new shortcut.</b> Open Shortcuts and tap the <b>Shortcuts</b> tab (bottom or left), then <b>+</b> (top right). Tap the name at the top (it says something like New Shortcut), choose <b>Rename</b>, and type <b>Send to SongTrak</b>.</li>
+<li>SongTrakFS does not connect to those websites and cannot see your accounts there.</li>
+<li><b>Make the Shortcut</b> (once on each device). One Shortcut handles both a YouTube Music link and an Ultimate Guitar chord sheet: it looks at what you shared and copies the right thing to the clipboard. It never opens a web page, so you stay in the SongTrakFS app on your Home Screen. You build it in the <b>Shortcuts</b> app (the purple and pink app; if it is missing, install it free from the App Store). Every action is found the same way: open the action list, tap its search box, type the name given in brackets and tap the matching result.<ol>
+<li><b>Start a new shortcut.</b> Open Shortcuts and tap the <b>Shortcuts</b> tab (bottom or left), then <b>+</b> (top right). Tap the name at the top (it says something like New Shortcut), choose <b>Rename</b>, and type <b>Send to SongTrakFS</b>.</li>
 <li><b>Put it in the Share list.</b> Tap <b>ⓘ</b> (Details; on an iPad it is at the top of the side panel) and turn on <b>Show in Share Sheet</b>. Back in the shortcut, the top box reads <b>Receive … from Share Sheet</b> (it may say <b>Apps and URLs</b>). Tap the blue words after Receive, tap <b>Clear</b>, then tick only <b>Safari web pages</b> and <b>URLs</b> and tap <b>Done</b>. Without Safari web pages, the chord-sheet part fails with a message about converting a URL to a Safari Web Page.</li>
 <li><b>How adding works.</b> Tap the <b>action list</b> button (a stack of cards, or <b>+</b> at the bottom) to open it. Tap a result and it lands at the very bottom of the shortcut. To move it, touch and hold its title until it lifts, drag it to the place and let go. Dropping it just under an <b>If</b> or <b>Otherwise</b> line puts it inside that part. Blue rounded labels in an action are called <b>chips</b>: they stand for a result from another action. Tap a chip to swap it for another.</li>
 <li><b>Action 1: Get URLs from Input</b> (search: <b>Get URLs from Input</b>). Its chip must read <b>Shortcut Input</b>. If it does not, tap the chip and choose <b>Shortcut Input</b>.</li>
 <li><b>Action 2: If</b> (search: <b>If</b>; it is under Scripting, then Control Flow). It brings its own <b>Otherwise</b> and <b>End If</b> lines. Drag it under Action 1. Tap its first chip and choose <b>URLs</b>. Tap <b>has any value</b>, choose <b>contains</b>, then type <code>youtube.com</code> in the box.</li>
 <li><b>For a YouTube link</b>, add these two just under the <b>If</b> line, in this order:<ol>
 <li><b>Copy to Clipboard</b> (search: <b>Copy to Clipboard</b>). Its chip must read <b>URLs</b>. If not, tap it and choose <b>URLs</b>.</li>
-<li><b>Show Notification</b> (search: <b>Show Notification</b>). Type <code>Link copied. In SongTrak use Import, From clipboard.</code></li>
+<li><b>Show Notification</b> (search: <b>Show Notification</b>). Type <code>Link copied. In SongTrakFS use Import, From clipboard.</code></li>
 </ol></li>
 <li><b>For a chord sheet</b>, add these three just under the <b>Otherwise</b> line, in this order:<ol>
 <li><b>Run JavaScript on Web Page</b> (search: <b>JavaScript</b>). Its chip must read <b>Shortcut Input</b>. Select everything in its code box, delete it, and paste the code at the end of this list. It reads the chord chart from an Ultimate Guitar page. The first time, iOS asks you to allow scripting: open the <b>Settings</b> app, go to <b>Apps</b>, then <b>Shortcuts</b>, then <b>Advanced</b> (on older versions, <b>Settings</b>, then <b>Shortcuts</b>, then <b>Advanced</b>), and turn on <b>Allow Running Scripts</b>. Then come back and run the shortcut again.</li>
 <li><b>Copy to Clipboard</b> (search: <b>Copy to Clipboard</b>). Its chip must read <b>JavaScript Result</b>. If not, tap it and choose <b>JavaScript Result</b>.</li>
-<li><b>Show Notification</b> (search: <b>Show Notification</b>). Type <code>Chord sheet copied. Open SongTrak and use Import, From clipboard.</code></li>
+<li><b>Show Notification</b> (search: <b>Show Notification</b>). Type <code>Chord sheet copied. Open SongTrakFS and use Import, From clipboard.</code></li>
 </ol></li>
 <li><b>What it should look like at the end.</b> Compare your shortcut with this outline. It is only a picture to compare with: do <b>not</b> copy it into any action. The indented lines sit inside the If and Otherwise parts:
 <pre class="hout">Receive Safari web pages, URLs from Share Sheet
@@ -1474,8 +1474,8 @@ Otherwise
     Copy to Clipboard  JavaScript Result
     Show Notification  Chord sheet copied...
 End If</pre></li>
-<li><b>Try it.</b> For a YouTube link: open the song in SongTrak first. In YouTube Music tap <b>Share</b>, then <b>Send to SongTrak</b>. Open SongTrak from your Home Screen and choose <b>Import</b>, then <b>From clipboard</b>. The link is saved with the open song (it asks first if the song already has a different link). For a chord sheet: open the chart in Safari, tap <b>Share</b>, then <b>Send to SongTrak</b>. In SongTrak choose <b>Import</b>, then <b>From clipboard</b>; it asks before adding the song. The <b>Paste</b> buttons in the song editor use the same check: in the YouTube link box it takes a link, under Edit tools it takes a chord sheet (or puts a link in the YouTube box). If the shortcut is not in the Share list, scroll to the bottom of the list, tap <b>Edit Actions</b> and switch it on. The first time, tap <b>Allow</b>.</li>
-<li><b>If it does not work:</b> Check that <b>Allow Running Scripts</b> is on (see the Run JavaScript step above); without it the chord-sheet part does nothing. <b>Run JavaScript on Web Page</b> works from Safari itself and may not appear when you share from the small browser sheet that SongTrak opens, so open the page in Safari first. iOS also shows a small <b>Paste</b> bubble the first time SongTrak reads the clipboard; tap it.</li>
+<li><b>Try it.</b> For a YouTube link: open the song in SongTrakFS first. In YouTube Music tap <b>Share</b>, then <b>Send to SongTrakFS</b>. Open SongTrakFS from your Home Screen and choose <b>Import</b>, then <b>From clipboard</b>. The link is saved with the open song (it asks first if the song already has a different link). For a chord sheet: open the chart in Safari, tap <b>Share</b>, then <b>Send to SongTrakFS</b>. In SongTrakFS choose <b>Import</b>, then <b>From clipboard</b>; it asks before adding the song. The <b>Paste</b> buttons in the song editor use the same check: in the YouTube link box it takes a link, under Edit tools it takes a chord sheet (or puts a link in the YouTube box). If the shortcut is not in the Share list, scroll to the bottom of the list, tap <b>Edit Actions</b> and switch it on. The first time, tap <b>Allow</b>.</li>
+<li><b>If it does not work:</b> Check that <b>Allow Running Scripts</b> is on (see the Run JavaScript step above); without it the chord-sheet part does nothing. <b>Run JavaScript on Web Page</b> works from Safari itself and may not appear when you share from the small browser sheet that SongTrakFS opens, so open the page in Safari first. iOS also shows a small <b>Paste</b> bubble the first time SongTrakFS reads the clipboard; tap it.</li>
 </ol>
 <p><b>The code for the Run JavaScript on Web Page action.</b> Tap <b>Copy the code</b> (or tap the box once to select it all, then copy), then paste it into that action.</p>
 <button class="btn" type="button" id="hcopyjs" onclick="var b=this,p=document.getElementById('hjscode'),t=p.textContent;function sel(){var r=document.createRange();r.selectNodeContents(p);var g=getSelection();g.removeAllRanges();g.addRange(r);b.textContent='Selected: now tap Copy'}try{navigator.clipboard.writeText(t).then(function(){b.textContent='Copied'},sel)}catch(e){sel()}">Copy the code</button>
@@ -1488,8 +1488,8 @@ completion('{new_song}\n{title: '+tc(ti)+'}\n{artist: '+tc(ar)+'}\n\n'+t+'\n');<
 <li>The player is YouTube's own embedded player. Some videos do not allow it and show an error.</li>
 <li>It does not follow the drum tempo: set the beat yourself.</li>
 <li>The link is saved with the song and travels with exports and backups.</li>
-<li><b>Your YouTube account:</b> SongTrak never asks for, sees or stores a YouTube login. Only the video link is saved. The small player is not signed in, so ads can play, YouTube Premium does not apply, and age-restricted or account-only videos will not play.</li>
-<li>Searching opens YouTube Music in its own app or in Safari, where you are signed in as usual.</li><li>When you swipe back to SongTrak you may see a blank white page over it. That is the empty in-app browser iOS leaves behind. Tap its <b>✕</b> to close it; your music keeps playing. SongTrak also tries to close it for you, which iOS does not always allow.</li><li>The YouTube Music app option is saved on this device only. Come back to SongTrak and the music keeps playing in the background with Premium. Whether SongTrak's drums and the other app's music play together depends on your iPad, so try it before a gig.</li>
+<li><b>Your YouTube account:</b> SongTrakFS never asks for, sees or stores a YouTube login. Only the video link is saved. The small player is not signed in, so ads can play, YouTube Premium does not apply, and age-restricted or account-only videos will not play.</li>
+<li>Searching opens YouTube Music in its own app or in Safari, where you are signed in as usual.</li><li>When you swipe back to SongTrakFS you may see a blank white page over it. That is the empty in-app browser iOS leaves behind. Tap its <b>✕</b> to close it; your music keeps playing. SongTrakFS also tries to close it for you, which iOS does not always allow.</li><li>The YouTube Music app option is saved on this device only. Come back to SongTrakFS and the music keeps playing in the background with Premium. Whether SongTrakFS's drums and the other app's music play together depends on your iPad, so try it before a gig.</li>
 </ul></div></details>
 </div></details>
 <details class="htop"><summary>Tuner and tunings</summary><div class="htb">
@@ -1521,14 +1521,14 @@ completion('{new_song}\n{title: '+tc(ti)+'}\n{artist: '+tc(ar)+'}\n\n'+t+'\n');<
 </ul>
 <h5>Join</h5>
 <ul>
-<li>The leader taps <b>Send invite…</b> and sends the message. Tapping the link opens SongTrak and joins.</li>
+<li>The leader taps <b>Send invite…</b> and sends the message. Tapping the link opens SongTrakFS and joins.</li>
 <li>Or type the code under <b>Join with an invitation code</b> and tap <b>Join</b>. After <b>Leave the jam</b> the box already holds that jam's code (kept on this device), so rejoining is one tap.</li>
 <li>Joining needs the internet for a few seconds. A phone hotspot is enough. After that the devices talk directly to each other.</li>
 <li>No internet at all, or a <b>429</b>? Use <b>No internet? Pair with a QR code</b>. The leader taps <b>Add a player…</b>: a QR code appears. The new player taps <b>Join by scanning…</b> and points the camera at it. Their device then shows a reply QR code; the leader taps <b>Scan their reply</b> and points the camera at that. Do this once per new player. Both devices must be on the same Wi-Fi or hotspot.</li>
 <li>The camera asks for permission the first time. If it is refused or there is no camera, open <b>Use text codes instead</b> and copy the long code by hand (Messages or Notes work).</li>
 <li>The 4-letter code is not for this box: it goes only in <b>Join with an invitation code</b>.</li>
 <li>If joining says it could not reach the invitation service, the message gives the reason. Try opening the invite link in Safari, switching Wi-Fi off and on, or use Pair with a QR code.</li>
-<li>If it says <b>429</b>, the free ntfy.sh service is limiting your Wi-Fi: it allows only about 60 requests at once, then one every 10 seconds, for all devices sharing one address. SongTrak now asks only 4 times when you tap Join. Wait about 10 minutes, then try once, or use Pair with a QR code.</li>
+<li>If it says <b>429</b>, the free ntfy.sh service is limiting your Wi-Fi: it allows only about 60 requests at once, then one every 10 seconds, for all devices sharing one address. SongTrakFS now asks only 4 times when you tap Join. Wait about 10 minutes, then try once, or use Pair with a QR code.</li>
 </ul>
 <h5>While you play</h5>
 <ul>
@@ -1571,10 +1571,10 @@ completion('{new_song}\n{title: '+tc(ti)+'}\n{artist: '+tc(ar)+'}\n\n'+t+'\n');<
 <li>Anyone who knows the code could ask to join, so share it only with your group.</li>
 <li>Each device links to at most 8 others. Messages are passed on, so a bigger group still hears the leader.</li>
 <li>If the page is put to sleep or you leave the app, the link may drop.</li>
-<li>Use the same version of SongTrak on every device.</li>
+<li>Use the same version of SongTrakFS on every device.</li>
 <li>Your name, the drums tick and the save-offer tick are kept on this device only.</li>
 <li>The tabs (Tuner, Key, Jam, Drums, Loops, Pedals, Mixer) show in View as well as in Play, and are a little shorter to make room. In <b>Settings</b> you can hide any of them, drag them into another order (<b>Reset order</b> restores this one), and choose the <b>Jam</b> tab to open when Play opens.</li>
-<li>At startup (Settings, Screen, <b>At startup, resume previous session</b>, on by default): SongTrak reopens the song, setlist, sort and filters you last had open and scrolls the song list to it. It does not start Play.</li><li>Screen: SongTrak asks the device not to sleep while it is open (Settings, Screen, <b>Keep the screen awake while SongTrak is open</b>, on by default). Older iPads may need the Home Screen app for this to work.</li>
+<li>At startup (Settings, Screen, <b>At startup, resume previous session</b>, on by default): SongTrakFS reopens the song, setlist, sort and filters you last had open and scrolls the song list to it. It does not start Play.</li><li>Screen: SongTrakFS asks the device not to sleep while it is open (Settings, Screen, <b>Keep the screen awake while SongTrakFS is open</b>, on by default). Older iPads may need the Home Screen app for this to work.</li>
 </ul></div></details>
 
 </div></details>
@@ -1725,7 +1725,7 @@ body.dr:not(.playing) #dtabs{right:0}
 <text x="450" y="74" text-anchor="middle" font-size="18" fill="#46506f">An alternative to using the iPad's built-in microphone and speakers</text>
 <!-- iPad -->
 <rect class="sc-bx" x="40" y="130" width="210" height="150" rx="16"/><rect x="52" y="142" width="186" height="126" rx="8" fill="#fff" stroke="#9aa6c9" stroke-width="2"/>
-<text class="sc-t1" x="145" y="215" text-anchor="middle">iPad</text><text class="sc-t2" x="145" y="241" text-anchor="middle">running SongTrak</text>
+<text class="sc-t1" x="145" y="215" text-anchor="middle">iPad</text><text class="sc-t2" x="145" y="241" text-anchor="middle">running SongTrakFS</text>
 <!-- Hub -->
 <rect class="sc-hub" x="360" y="150" width="200" height="90" rx="12"/><text class="sc-t1" x="460" y="203" text-anchor="middle">USB hub</text><text class="sc-t2" x="460" y="228" text-anchor="middle">with power input</text>
 <!-- Scarlett -->
@@ -1814,7 +1814,7 @@ body.dr:not(.playing) #dtabs{right:0}
 <li>The starter chains include Hendrix-style fuzz, Blues crunch, Gilmour-style lead and Surf twang.</li>
 <li><b>Use on</b> copies a preset onto the chain you are viewing. A song stores its own copy of the pedals, not a link to the preset, so later changes to or deletion of the preset never change the song.</li>
 <li>The first line of the list switches the order between A to Z and newest first (your saved chains, with the date saved, come before the starter chains). The choice is remembered on this device.</li>
-<li>To give a chain to another SongTrak user, open <b>My chains…</b>, tap the chain and choose <b>Share</b>. The iPad Share sheet opens (or the chain is copied if sharing is not available), and the other person pastes the line with <b>Paste a chain…</b>.</li>
+<li>To give a chain to another SongTrakFS user, open <b>My chains…</b>, tap the chain and choose <b>Share</b>. The iPad Share sheet opens (or the chain is copied if sharing is not available), and the other person pastes the line with <b>Paste a chain…</b>.</li>
 </ul>
 <h5>How the four chains and the tick box fit together</h5>
 <ul>
@@ -1839,13 +1839,13 @@ body.dr:not(.playing) #dtabs{right:0}
 <h5>One-tap Shortcut (iPhone and iPad)</h5>
 <ul>
 <li>Apple gives no way to create a shortcut from code, and the Shortcuts app refuses shortcut files that Apple has not signed.</li>
-<li>The idea: build the <b>Send to SongTrak</b> shortcut once, tap its Share button and choose <b>Copy iCloud Link</b>. Help would then show that link, and anyone could add the finished shortcut with one tap instead of building it.</li>
+<li>The idea: build the <b>Send to SongTrakFS</b> shortcut once, tap its Share button and choose <b>Copy iCloud Link</b>. Help would then show that link, and anyone could add the finished shortcut with one tap instead of building it.</li>
 <li>The link only works while the shortcut stays shared on iCloud. Changing the shortcut later means sharing a new link.</li>
 </ul>
-<h5>Share to SongTrak on Android</h5>
+<h5>Share to SongTrakFS on Android</h5>
 <ul>
 <li>Android has no built-in app like Shortcuts. Automation apps such as Tasker, MacroDroid and Automate do similar jobs, but each is a separate app.</li>
-<li>A better idea: let the installed web app appear in the Android Share list itself (a web <b>share target</b>), so a YouTube link or a chord sheet goes straight into SongTrak with no shortcut.</li>
+<li>A better idea: let the installed web app appear in the Android Share list itself (a web <b>share target</b>), so a YouTube link or a chord sheet goes straight into SongTrakFS with no shortcut.</li>
 <li>This is believed to work in Chrome on Android for an installed web app. iPhone and iPad Safari do not support it.</li>
 </ul>
 </div></details>
@@ -1868,7 +1868,7 @@ body.dr:not(.playing) #dtabs{right:0}
 </ul>
 <details class="hmore"><summary>More info…</summary><div class="hm"><ul>
 <li>Text size, the four lyric and chord colours (light and dark, set separately) and the other settings are kept on each device and are not part of your library.</li>
-<li>SongTrak has no account or server. The cloud service you choose copies the backup file between your devices.</li>
+<li>SongTrakFS has no account or server. The cloud service you choose copies the backup file between your devices.</li>
 <li>If two devices change the same song, the later change wins, so tap <b>Back up now</b> before big edits.</li>
 </ul></div></details>
 
@@ -1888,7 +1888,7 @@ body.dr:not(.playing) #dtabs{right:0}
 <li><b>When Play opens, show</b> picks a tab that opens by itself.</li>
 <li><b>Fold the tabs away</b> sets how long they wait before sliding away (2 seconds, 5 seconds, or never).</li>
 <li>Switch on or off: swipe left to open Play and right to leave it; double-tap a song to open it in Play.</li>
-<li><b>The music-note button in Play opens</b> the small player in SongTrak, or the YouTube Music app (no ads with Premium).</li>
+<li><b>The music-note button in Play opens</b> the small player in SongTrakFS, or the YouTube Music app (no ads with Premium).</li>
 <li><b>Unlock for testing only</b> turns on the unfinished tabs for testers who have the code.</li>
 </ul>
 </div></details>
@@ -1903,29 +1903,29 @@ body.dr:not(.playing) #dtabs{right:0}
 <li>In a jam, the leader's three choices go to the followers with the song and are used on their screens for that song, in place of their own. Nothing is saved on the followers' devices.</li>
 <li><b>Accidentals</b> shows sharps (C♯) or flats (D♭).</li>
 <li><b>Your name</b> is used as the artist on songs you generate.</li>
-<li><b>Keep the screen awake</b> stops the iPad dimming while SongTrak is open.</li><li><b>At startup, resume previous session</b> reopens what you last had open (on by default).</li>
+<li><b>Keep the screen awake</b> stops the iPad dimming while SongTrakFS is open.</li><li><b>At startup, resume previous session</b> reopens what you last had open (on by default).</li>
 <li>These apply to this device only, not to your library.</li>
 </ul>
 </div></details>
 </div></details>
 <details class="hmaj"><summary>Licensing and copyright</summary><div class="hmb">
-<details class="htop"><summary>About SongTrak</summary><div class="htb">
+<details class="htop"><summary>About SongTrakFS</summary><div class="htb">
 <ul>
-<li>SongTrak is copyrighted. All rights reserved.</li>
+<li>SongTrakFS is copyrighted. All rights reserved.</li>
 <li>You may use it for your own music practice and performance.</li>
 <li>You may share the original web address (URL) that launches the app. Please do not copy the app itself or pass it on in any other way.</li>
-<li>SongTrak is offered "as is", at all times. The makers are not responsible for lost songs, or for any other damages, either financial or to reputation, resulting from this app not performing as advertised. Back up your data often.</li>
+<li>SongTrakFS is offered "as is", at all times. The makers are not responsible for lost songs, or for any other damages, either financial or to reputation, resulting from this app not performing as advertised. Back up your data often.</li>
 <li>Your songs stay on your device unless you export or share them yourself.</li>
-<li>SongTrak sends an anonymous count to the makers: one note when a device first opens the app, one each day it is opened, and one when it comes back on a later day. No songs, names or other data are sent. Switch it off in Settings under Screen.</li>
+<li>SongTrakFS sends an anonymous count to the makers: one note when a device first opens the app, one each day it is opened, and one when it comes back on a later day. No songs, names or other data are sent. Switch it off in Settings under Screen.</li>
 </ul>
 </div></details>
 <details class="htop"><summary>Your songs and song sheets</summary><div class="htb">
 <ul>
-<li>Most songs, lyrics, chord charts and tabs are protected by copyright. SongTrak gives you no right to copy them.</li>
+<li>Most songs, lyrics, chord charts and tabs are protected by copyright. SongTrakFS gives you no right to copy them.</li>
 <li>You are responsible for obeying the copyright laws and regulations where you live, and the terms of any site or service you take material from.</li>
 <li>Keep copyrighted song sheets for your own private use. Do not publish, sell or hand out copies of them.</li>
 <li>Your own songs, arrangements and notes are yours. Songs in the public domain are free to use.</li>
-<li>The test songs that come with SongTrak are original songs made for testing.</li>
+<li>The test songs that come with SongTrakFS are original songs made for testing.</li>
 </ul>
 </div></details>
 <details class="htop"><summary>Sharing and jamming</summary><div class="htb">
@@ -1944,19 +1944,19 @@ body.dr:not(.playing) #dtabs{right:0}
 <ul>
 <li>Importing a song from a chord chart site, another chord sheet app or a pasted page is for your own private use.</li>
 <li>Follow that site's terms of use, and any subscription terms you have agreed to. Some sites do not allow automatic collecting of their pages.</li>
-<li>SongTrak is not connected to, endorsed by or sponsored by those sites or apps.</li>
+<li>SongTrakFS is not connected to, endorsed by or sponsored by those sites or apps.</li>
 </ul>
 </div></details>
 <details class="htop"><summary>Music from YouTube</summary><div class="htb">
 <ul>
-<li>The music-note button opens a YouTube video in a small player or in the YouTube Music app. SongTrak does not store or copy the music.</li>
+<li>The music-note button opens a YouTube video in a small player or in the YouTube Music app. SongTrakFS does not store or copy the music.</li>
 <li>YouTube's own terms apply, including its ads and what Premium covers.</li>
 <li>The drum backing tracks are made by the app. They are not recordings.</li>
 </ul>
 </div></details>
-<details class="htop"><summary>Other people's work in SongTrak</summary><div class="htb">
+<details class="htop"><summary>Other people's work in SongTrakFS</summary><div class="htb">
 <ul>
-<li>SongTrak uses the free libraries jsQR (Apache License 2.0) and the Lucide icons (ISC licence).</li>
+<li>SongTrakFS uses the free libraries jsQR (Apache License 2.0) and the Lucide icons (ISC licence).</li>
 <li>The script letters in the logo are outlines taken from TeX Gyre Chorus (GUST Font Licence).</li>
 <li>Names such as YouTube and Apple belong to their owners and are used only to say what works with what.</li>
 </ul>
@@ -2130,7 +2130,7 @@ async function alogFlush(){alogT=null;if(!alogQ.length)return;var q=alogQ;alogQ=
 async function alogAll(){try{await alogFlush()}catch(e){}try{var db=await alogDb();var a=await new Promise(function(r){var q=db.transaction("l").objectStore("l").getAll();q.onsuccess=function(){r(q.result||[])};q.onerror=function(){r([])}});db.close();return a}catch(e){return[]}}
 function alogStamp(t){var d=new Date(t),z=function(n){return(n<10?"0":"")+n};return d.getFullYear()+"-"+z(d.getMonth()+1)+"-"+z(d.getDate())+" "+z(d.getHours())+":"+z(d.getMinutes())+":"+z(d.getSeconds())}
 function alogLine(x){return alogStamp(x.t)+"  "+x.k+"  "+String(x.a+(x.d?" | "+x.d:"")).replace(/\s*[\r\n]+\s*/g," / ")}
-async function alogText(){var a=await alogAll();return alogStamp(Date.now())+"  log  SongTrak activity log: "+a.length+" lines, oldest first, times are this device's local time\n"+a.map(alogLine).join("\n")}
+async function alogText(){var a=await alogAll();return alogStamp(Date.now())+"  log  SongTrakFS activity log: "+a.length+" lines, oldest first, times are this device's local time\n"+a.map(alogLine).join("\n")}
 function keepBad(src,raw){var l=lsGet(CK,[]);l.push({t:Date.now(),src:src,raw:raw});l=l.slice(-2);var ok=lsSet(CK,l);if(!ok&&l.length>1){l=l.slice(-1);ok=lsSet(CK,l)}return ok}
 function cleanLib(d){var bad=[],ss=[],ls=[],ps=[],fs=[];
  d.songs.forEach(function(x,i){if(!x||typeof x!="object"||x.id==null||x.id===""){bad.push(x);return}if(typeof x.title!="string")x.title=x.title==null?"Untitled":String(x.title);if(x.body!=null&&typeof x.body!="string")x.body=String(x.body);ss.push(x)});
@@ -2342,7 +2342,7 @@ function runImport(fs_,inp){if(!fs_.length)return;
   else{addSongs(a);tab="S";pick(a.length?songs[songs.length-1].id:cur.id);setTimeout(function(){$("locate").click()},0);if(bkSets.length){var nk=function(x){return String(x||"").trim().toLowerCase()},nn=0,byT={};songs.forEach(function(x){byT[nk(x.title)+"|"+nk(x.artist)]=x});Object.keys(dbMap).forEach(function(k){var o=dbMap[k];if(!o.id)dbMap[k]=byT[nk(o.title)+"|"+nk(o.artist)]||null});bkSets.forEach(function(st){var ids=[];st.dbids.forEach(function(d){var o=dbMap[d];if(o&&o.id)ids.push(o.id)});if(!ids.length)return;var base=st.name,n2=2;while(lists.some(function(x){return x.name==base}))base=st.name+" ("+n2++ +")";lists.push({id:"l"+Date.now()+Math.floor(Math.random()*1e6),name:base,ids:ids,created:Date.now(),imp:Date.now()});nn++});if(nn){save();renderList();ask(nn+" setlists imported from the backup.",{ok:"OK",noCancel:true})}}}
   inp.value=""})}
 $("dir").onchange=function(){var all=Array.prototype.slice.call(this.files),ok=all.filter(function(f){return/\.(pro|cho|crd|chopro|onsong|txt|text|backup|zip|onsongarchive)$/i.test(f.name)&&f.name.charAt(0)!="."}),inp=this;
- if(!ok.length){ask("No song files found in that folder. SongTrak imports .pro, .cho, .crd, .chopro, .onsong and .txt files.",{ok:"OK",noCancel:true});inp.value="";return}
+ if(!ok.length){ask("No song files found in that folder. SongTrakFS imports .pro, .cho, .crd, .chopro, .onsong and .txt files.",{ok:"OK",noCancel:true});inp.value="";return}
  runImport(ok,inp)};
 $("file").onchange=function(){runImport(Array.prototype.slice.call(this.files),this)};
 window.__needsParse=function(v){return!/\[[^\]]+\]/.test(v)||/^\s*\{/m.test(v)||/\[\/?ch\]/i.test(v)||v.split("\n").some(function(x){var m=x.match(/^\s*\[([^\]]+)\]\s*$/);return m&&!CRE.test(m[1].trim())})};
@@ -2476,7 +2476,7 @@ function makeZip(files){var enc=new TextEncoder(),parts=[],cd=[],off=0,nw=new Da
 function expMeta(s){var ll=linkLines(s).join("\n"),t=metaTextFor(s,{});if(ll)t=t.replace(/\n\n/,"\n"+ll+"\n\n");return t.replace(/^[ \t]*#[ \t]*(.+?)[ \t]*$/gm,"{comment: $1}")}
 async function exportSongs(ss){if(!ss.length)return;
  var f=await chooseDlg("Export "+ss.length+(ss.length==1?" song":" songs"),[{label:"Zip file: one ChordPro file per song",v:"zip"},{label:"One text file with all the songs",v:"one"}],"The files are plain ChordPro text, which OnSong and many other apps can read.",undefined,{chk:"Include song data: key, capo, beat, tags and setlists. Other apps ignore the extras.",on:(function(){try{return localStorage.getItem("songtrak-expmeta")!=="0"}catch(e){return true}})()});if(!f)return;var wm=chooseDlg.chkOn;try{localStorage.setItem("songtrak-expmeta",wm?"1":"0")}catch(e){}
- var base="SongTrak songs ("+ss.length+")",name,blob,text="";
+ var base="SongTrakFS songs ("+ss.length+")",name,blob,text="";
  if(f=="zip"){var used={};blob=makeZip(ss.map(function(s){var n=(s.title+(s.artist?" - "+s.artist:"")).replace(/[\\/:*?"<>|]+/g," ").trim()||"song",k=n.toLowerCase(),c=used[k]=(used[k]||0)+1;return{name:(c>1?n+" ("+c+")":n)+".txt",text:wm?expMeta(s):cpSong(s)}}));name=base+".zip"}
  else{text=ss.map(function(s){return wm?expMeta(s):cpSong(s)}).join("\n{new_song}\n");blob=new Blob([text],{type:"text/plain;charset=utf-8"});name=base+".txt"}
  var sf=null;try{sf=new File([blob],name,{type:blob.type});if(!(TOUCH&&navigator.canShare&&navigator.canShare({files:sf?[sf]:[]})))sf=null}catch(e){sf=null}
@@ -2586,7 +2586,7 @@ function placeM(m,b){var r=b.getBoundingClientRect(),w=m.offsetWidth,h=m.offsetH
 var shCtx="song";
 function buildSHL(){var m=$("shmenu");shCtx="list";m.innerHTML='<button role="menuitemcheckbox" aria-checked="'+shMy+'" data-a="meta">'+(shMy?"\u2611":"\u2610")+' Include my key and capo</button><div class="hd">Off: songs are sent in their original key</div><hr><button role="menuitem" data-a="email">Email as attachment</button><button role="menuitem" data-a="sms">Message</button><button role="menuitem" data-a="wa">WhatsApp</button><button role="menuitem" data-a="save">Save as text</button><button role="menuitem" data-a="copy">Copy to clipboard</button>'}
 function listPayload(){var l=curSL;return{text:listText(l),name:(String(l.name).replace(/[\\/:*?"<>|]+/g," ").trim()||"setlist")+" (setlist).txt",sub:"Setlist: "+l.name}}
-function buildSH(){var m=$("shmenu");shCtx="song";m.innerHTML='<button role="menuitemcheckbox" aria-checked="'+shMeta+'" data-a="meta">'+(shMeta?"\u2611":"\u2610")+' Include all song data</button><div class="hd">For another SongTrak user: key, capo, details and setlists</div><hr><button role="menuitem" data-a="sys">Share\u2026</button><button role="menuitem" data-a="email">Email as attachment</button><button role="menuitem" data-a="sms">Message</button><button role="menuitem" data-a="wa">WhatsApp</button><button role="menuitem" data-a="save">Save as text</button><button role="menuitem" data-a="copy">Copy to clipboard</button><hr><button role="menuitem" data-a="print">Print</button>'}
+function buildSH(){var m=$("shmenu");shCtx="song";m.innerHTML='<button role="menuitemcheckbox" aria-checked="'+shMeta+'" data-a="meta">'+(shMeta?"\u2611":"\u2610")+' Include all song data</button><div class="hd">For another SongTrakFS user: key, capo, details and setlists</div><hr><button role="menuitem" data-a="sys">Share\u2026</button><button role="menuitem" data-a="email">Email as attachment</button><button role="menuitem" data-a="sms">Message</button><button role="menuitem" data-a="wa">WhatsApp</button><button role="menuitem" data-a="save">Save as text</button><button role="menuitem" data-a="copy">Copy to clipboard</button><hr><button role="menuitem" data-a="print">Print</button>'}
 function shareSong(){var m=$("shmenu"),sb=$("share");if(!cur)return;
  if(TOUCH&&navigator.share){var sfl=null,sname=(cur.title||"song").replace(/[\\/:*?"<>|]+/g," ").trim()||"song";try{var sfx=new File([metaText()],sname+".txt",{type:"text/plain"});if(navigator.canShare&&navigator.canShare({files:[sfx]}))sfl=sfx}catch(x){}
   if(sfl){navigator.share({files:[sfl],title:cur.title+(cur.artist?" - "+cur.artist:"")}).catch(function(x){if(x&&x.name!="AbortError")ask("Sharing did not work. Try again.",{ok:"OK",noCancel:true})});return}}
@@ -2643,7 +2643,7 @@ $("chealth").onclick=async function(){await bakInit();var l=lsGet(HK,[]),bk=bakC
 $("cfile").onchange=async function(){var f=this.files[0],inp=this;if(!f)return;
  try{var o=JSON.parse(await f.text());if(!o||!o.j)throw 0;JSON.parse(o.j);
   if(await ask("Replace all songs on this device with the ones in "+f.name+"?",{ok:"Replace"})){adopt(o.at||Date.now(),o.j);save();cst("Songs restored from "+f.name+".")}}
- catch(e){cst("That file isn't a SongTrak library.")}inp.value=""};
+ catch(e){cst("That file isn't a SongTrakFS library.")}inp.value=""};
 setInterval(function(){if(dirH&&!document.hidden)cloudSync(false)},20000);
 function wakeSync(){if(!dirH||document.hidden||Date.now()-lastCS<3000)return;cloudSync(false)}
 document.addEventListener("visibilitychange",wakeSync);window.addEventListener("pageshow",wakeSync);window.addEventListener("focus",wakeSync);window.addEventListener("online",wakeSync);
@@ -2706,7 +2706,7 @@ async function libFromText(txt,name){if(window.__setIn&&window.__setIn.is(txt))r
  try{var o=JSON.parse(txt);if(!o||!o.j)throw 0;JSON.parse(o.j);
   var older=at&&o.at&&o.at<at,msg=older?"This file is OLDER than the songs on this device.\n\nBackup saved: "+fmtT(o.at)+"\nThis device: "+fmtT(at)+"\n\nOpen it anyway and replace your songs?":"Replace all songs on this device with the ones in "+name+"?";
   if(await ask(msg,{ok:older?"Load anyway":"Replace"})){adopt(o.at||Date.now(),o.j);renderList();markFile(true);cst("Songs restored from "+name+".");return true}}
- catch(e){cst("That isn't a SongTrak library file.")}return false}
+ catch(e){cst("That isn't a SongTrakFS library file.")}return false}
 $("cfile").onchange=async function(){var f=this.files[0],inp=this;if(!f)return;alog("file","File chosen",f.name+", "+Math.round(f.size/1024)+" KB");await libFromText(await f.text(),f.name);inp.value=""};
 /* other ways to move a library: copy/paste its text, load the test songs from the site, or drop the file on the page */
 $("ccopy").onclick=async function(){var t=await libEncode(JSON.stringify({at:at||Date.now(),j:snap()}));
@@ -2771,9 +2771,9 @@ bakInit();
   var a=document.createElement("a");a.href=URL.createObjectURL(file);a.download=name;document.body.appendChild(a);a.click();setTimeout(function(){a.remove();URL.revokeObjectURL(a.href)},2000);alog("file","Save "+what,"downloaded "+name);cst(what+" saved as "+name+".")}
  async function copyText(t,what){try{await navigator.clipboard.writeText(t);alog("file","Copy "+what,Math.round(t.length/1024)+" KB copied");cst(what+" copied ("+Math.max(1,Math.round(t.length/1024))+" KB). Paste it into a message.")}catch(e){alog("file","Copy "+what,"clipboard refused; showed a copy box");await _ask("Copying was blocked. Select all and copy this text by hand:",{text:t,edit:true,ok:"Done",noCancel:true})}}
  var stamp=function(){var d=new Date(),z=function(n){return(n<10?"0":"")+n};return d.getFullYear()+z(d.getMonth()+1)+z(d.getDate())+"-"+z(d.getHours())+z(d.getMinutes())};
- $("clogv").onclick=async function(){var t=await alogText();var p=_ask("Activity log",{text:t,ok:"Copy log",alt:"Save log file"});setTimeout(function(){try{$("dx").scrollTop=1e7}catch(e){}},80);var r=await p;if(r===true)copyText(t,"Log");else if(r==="alt")shareText("SongTrak-log-"+stamp()+".txt",t,"Log file")};
+ $("clogv").onclick=async function(){var t=await alogText();var p=_ask("Activity log",{text:t,ok:"Copy log",alt:"Save log file"});setTimeout(function(){try{$("dx").scrollTop=1e7}catch(e){}},80);var r=await p;if(r===true)copyText(t,"Log");else if(r==="alt")shareText("SongTrakFS-log-"+stamp()+".txt",t,"Log file")};
  $("clogc").onclick=async function(){copyText(await alogText(),"Log")};
- $("clogs").onclick=async function(){shareText("SongTrak-log-"+stamp()+".txt",await alogText(),"Log file")};
+ $("clogs").onclick=async function(){shareText("SongTrakFS-log-"+stamp()+".txt",await alogText(),"Log file")};
  $("cstor").onclick=async function(){var t=await storageReport();alog("storage","Check storage",t.split("\n").slice(0,4).join(" "));var r=await _ask("Storage",{text:t,ok:"Copy",alt:"Close"});if(r===true)copyText(t,"Storage report")};
  /* start-up line, after the safety-copy check has had time to finish */
  setTimeout(async function(){try{var t=await storageReport(),v=($("ver")&&$("ver").textContent||"").trim();alog("start","App start",v+"; device "+(localStorage.getItem("songtrak-devname")||"unnamed")+"; "+songs.length+" songs, library "+KB(snap().length)+"; "+t.split("\n").filter(function(x){return/^(Browser storage|Regular storage|Kept in)/.test(x)}).join(" "))}catch(e){}},3000);
@@ -3050,7 +3050,7 @@ async function lvCal(){
  var stopped=CAL.cancel;CAL.cancel=0;
  if(stopped){lvSave();lvBuild();st.textContent="Stopped. Levels so far are kept.";return}
  lvSave();lvBuild();
- var t="SONGTRAK-LEVELS\nSongTrak "+((document.getElementById("ver")||{}).textContent||"")+"\nDate: "+new Date().toISOString().slice(0,16).replace("T"," ")+" UTC\nDrum Volume slider: "+dv+"  Small-speaker kick: "+(ks?"on":"off")+"\nBuilt-in boost (DEF) = current baseline boost. Peak = dBFS at the Output meter, one hit at 100%.\nSound | DEF | peak at 100% | final % | final peak | target | status | suggested baseline (DEF x final%)\n";
+ var t="SONGTRAK-LEVELS\nSongTrakFS "+((document.getElementById("ver")||{}).textContent||"")+"\nDate: "+new Date().toISOString().slice(0,16).replace("T"," ")+" UTC\nDrum Volume slider: "+dv+"  Small-speaker kick: "+(ks?"on":"off")+"\nBuilt-in boost (DEF) = current baseline boost. Peak = dBFS at the Output meter, one hit at 100%.\nSound | DEF | peak at 100% | final % | final peak | target | status | suggested baseline (DEF x final%)\n";
  res.forEach(function(x){var df=DEF[x.r]||1;t+=x.n+" ("+x.r+") | "+df+" | "+x.d0+" | "+x.p+"% | "+x.d1+" | "+x.tg+" | "+x.s+" | "+(Math.round(df*x.p)/100)+"\n"});
  var ok=false;try{await navigator.clipboard.writeText(t);ok=true}catch(e){}
  st.textContent=ok?"Done. The report is copied. Paste it into your message to Claude.":"Done. Copy the report from the box.";
@@ -3690,7 +3690,7 @@ var _rdM=runDetect;runDetect=function(){var c=parseInt($("ec").value)||0,mv=$("e
  syncMK()};$("dkey").onclick=function(){runDetect()};
 load();cur=byId(hist[hp])||songs[0];draw();if(cur&&hist.indexOf(cur.id)<0){hist=[cur.id];hp=0}renderList();if(loadNote)setTimeout(function(){ask(loadNote,{ok:"OK",noCancel:true})},500);
 setTimeout(async function(){var ok=false;try{if(localStorage.getItem("cc2help")==null){localStorage.setItem("cc2help","1");ok=localStorage.getItem("cc2help")=="1"}}catch(x){}
- if(!ok)return;var r=await ask("Welcome to SongTrak! Would you like a quick tour of what it can do?",{ok:"Show me around",alt:"Not now",noCancel:true});if(r===true)$("helpbtn").click()},700);
+ if(!ok)return;var r=await ask("Welcome to SongTrakFS! Would you like a quick tour of what it can do?",{ok:"Show me around",alt:"Not now",noCancel:true});if(r===true)$("helpbtn").click()},700);
 
 /* v1.8 play window: key slide-out and bar height */
 (function(){var h=$("lsplit"),K="songtrak-lw",R=document.documentElement,MIN=220;
@@ -3851,7 +3851,7 @@ function fxDraw(){var b=$("fxb");if(!b)return;var L=fx.c[fxc],h='<div class="fxt
  b.innerHTML=h;var si=$("fxsi");if(si){si.innerHTML='<option value="">Default input</option>'+devs.map(function(d,n){return'<option value="'+esc(d.deviceId)+'">'+esc(d.label||"Input "+(n+1))+"</option>"}).join("");si.value=devs.some(function(d){return d.deviceId==fx.si})?fx.si:""}var fc=$("fxch");if(fc)fc.value=CHN[3]}
 function fxStruct(){saveFx();fxDraw();if(fxc==3)soloRestart()}
 var FXP0=[{name:"Clean sparkle",c:[{t:"ch",p:{rate:.6,depth:.4,mix:.4}},{t:"rv",p:{size:1.8,mix:.25}}]},{name:"Crunch",c:[{t:"cp",p:{}},{t:"od",p:{drive:.55,tone:.5,level:.8}},{t:"rv",p:{size:1.2,mix:.15}}]},{name:"Slap-back",c:[{t:"dl",p:{time:120,fb:.15,mix:.3}}]},{name:"Bass fatten",c:[{t:"cp",p:{amt:.6}},{t:"eq",p:{lo:4,mid:0,hi:-4}},{t:"oc",p:{oct:.6,dry:1}}]},{name:"Vocal plate",c:[{t:"cp",p:{amt:.45}},{t:"eq",p:{lo:-3,mid:0,hi:3}},{t:"rv",p:{size:2.2,mix:.25}}]},{name:"Hendrix-style fuzz",c:[{t:"wh",p:{pos:.4}},{t:"fz",p:{fuzz:.75,tone:.55,level:.55}},{t:"tr",p:{rate:5,depth:.3}},{t:"ch",p:{rate:.8,depth:.6,mix:.35}},{t:"rv",p:{size:1.4,mix:.18}}]},{name:"Blues crunch",c:[{t:"od",p:{drive:.45,tone:.5,level:.9}},{t:"eq",p:{lo:0,mid:2,hi:0}},{t:"rv",p:{size:1.1,mix:.15}}]},{name:"Gilmour-style lead",c:[{t:"cp",p:{amt:.4}},{t:"od",p:{drive:.6,tone:.45,level:.8}},{t:"dl",p:{time:440,fb:.4,mix:.3}},{t:"rv",p:{size:2.4,mix:.3}}]},{name:"Surf twang",c:[{t:"eq",p:{lo:-3,mid:0,hi:5}},{t:"tr",p:{rate:7,depth:.5}},{t:"rv",p:{size:2.8,mix:.4}}]}];
-function fxReqText(w){var L=Object.keys(FXC).map(function(k){var d=FXC[k];return"- "+k+" = "+d.n+": "+d.p.map(function(q){return q[0]+" ("+q[1]+", "+q[2]+" to "+q[3]+")"}).join(", ")}).join("\n");return"I use the SongTrak guitar pedalboard. Make me a pedal chain for: "+(w||"[TYPE THE ARTIST, SONG OR SOUND HERE]")+"\n\nUse ONLY these pedals (the code before the = is the pedal type \"t\"), in signal order from first to last, at most 12:\n"+L+"\n\nReply with ONE line only, inside a code block, in exactly this form (a name of up to 40 characters, then the chain; every value must be a number inside the range above; \"on\" is 1 or 0):\nSONGTRAK-CHAIN {\"name\":\"Name\",\"c\":[{\"t\":\"fz\",\"on\":1,\"p\":{\"fuzz\":0.7,\"tone\":0.5,\"level\":0.6}}]}\n\nBefore the code block, say in one or two short lines which parts of the real sound you had to approximate with these pedals."}
+function fxReqText(w){var L=Object.keys(FXC).map(function(k){var d=FXC[k];return"- "+k+" = "+d.n+": "+d.p.map(function(q){return q[0]+" ("+q[1]+", "+q[2]+" to "+q[3]+")"}).join(", ")}).join("\n");return"I use the SongTrakFS guitar pedalboard. Make me a pedal chain for: "+(w||"[TYPE THE ARTIST, SONG OR SOUND HERE]")+"\n\nUse ONLY these pedals (the code before the = is the pedal type \"t\"), in signal order from first to last, at most 12:\n"+L+"\n\nReply with ONE line only, inside a code block, in exactly this form (a name of up to 40 characters, then the chain; every value must be a number inside the range above; \"on\" is 1 or 0):\nSONGTRAK-CHAIN {\"name\":\"Name\",\"c\":[{\"t\":\"fz\",\"on\":1,\"p\":{\"fuzz\":0.7,\"tone\":0.5,\"level\":0.6}}]}\n\nBefore the code block, say in one or two short lines which parts of the real sound you had to approximate with these pedals."}
 async function fxReq(){var w=await ask("Which artist, song or sound do you want?",{input:"",ok:"Copy to clipboard"});if(w==null)return;w=String(w).replace(/\s+/g," ").trim().slice(0,200);if(!w){fxMsg("Type an artist, song or sound first, for example: Jimi Hendrix, Voodoo Child.");return}var t=fxReqText(w);try{await navigator.clipboard.writeText(t);fxMsg("Request for \u201c"+w+"\u201d copied. Paste it into a chat with Claude, then copy Claude\u2019s code line and tap Paste a chain\u2026.")}catch(e){await ask("Copy this request",{text:t,ok:"Done",noCancel:true})}}
 async function fxPaste(){var v=await ask("Paste the SONGTRAK-CHAIN line from Claude",{input:"",ok:"Add"});if(v==null)return;v=String(v);var a=v.indexOf("{"),b=v.lastIndexOf("}"),o=null;if(a>=0&&b>a){try{o=JSON.parse(v.slice(a,b+1))}catch(e){}}
  if(!o||!Array.isArray(o.c)){fxMsg("That is not a chain. Paste the whole line that starts SONGTRAK-CHAIN.");return}
@@ -3861,8 +3861,8 @@ async function fxPaste(){var v=await ask("Paste the SONGTRAK-CHAIN line from Cla
  if(fx.c[fxc].length&&!await ask("Replace the pedals on "+CHN[fxc]+" with \u201c"+nm+"\u201d? You can then try it and save it to My chains.",{ok:"Replace"}))return;
  fx.c[fxc]=cl;fxNm[fxc]=nm;fxStruct();fxMsg("Pasted \u201c"+nm+"\u201d onto "+CHN[fxc]+(lost>0?" ("+lost+" unknown or extra left out)":"")+". Try it, change the name or pedals if you like, then tap Save to My chains.")}
 async function fxShare(q){var t="SONGTRAK-CHAIN "+JSON.stringify({name:q.name,c:cleanChain(JSON.parse(JSON.stringify(q.c)))});
- try{if(navigator.share){await navigator.share({title:q.name+" (SongTrak chain)",text:t});fxMsg("Shared \u201c"+q.name+"\u201d.");return}}catch(e){if(e&&e.name=="AbortError")return}
- try{await navigator.clipboard.writeText(t);fxMsg("Copied \u201c"+q.name+"\u201d. Paste it into a message or email; the other person taps Paste a chain\u2026 in SongTrak.")}catch(e){await ask("Copy this chain",{text:t,ok:"Done",noCancel:true})}}
+ try{if(navigator.share){await navigator.share({title:q.name+" (SongTrakFS chain)",text:t});fxMsg("Shared \u201c"+q.name+"\u201d.");return}}catch(e){if(e&&e.name=="AbortError")return}
+ try{await navigator.clipboard.writeText(t);fxMsg("Copied \u201c"+q.name+"\u201d. Paste it into a message or email; the other person taps Paste a chain\u2026 in SongTrakFS.")}catch(e){await ask("Copy this chain",{text:t,ok:"Done",noCancel:true})}}
 function fxTs(q){var n=parseInt(String(q.id||"").slice(1,-3),36);return isFinite(n)?n:0}
 async function fxMine(){var by=lsg("songtrak-chsort")=="d"?"d":"a",al=FXP0.map(function(q){return{n:q.name,t:0,l:{label:q.name,sub:"Starter chain",v:"s:"+q.name}}}).concat(fx.p.map(function(q){var t=fxTs(q);return{n:q.name,t:t,l:{label:q.name,sub:"Saved by you"+(t>1e12?", "+new Date(t).toLocaleDateString(undefined,{day:"numeric",month:"short"}):""),v:"p:"+q.id}}}));
  al.sort(by=="a"?function(x,y){return x.n.toLowerCase()<y.n.toLowerCase()?-1:x.n.toLowerCase()>y.n.toLowerCase()?1:0}:function(x,y){return y.t-x.t||(x.n.toLowerCase()<y.n.toLowerCase()?-1:1)});
@@ -4186,7 +4186,7 @@ document.addEventListener("visibilitychange",function(e){if(window.__rst)e.stopI
 /* v3.164 Copy app screen to clipboard */
 (function(){var errs=[];window.addEventListener("error",function(e){errs.push((e.message||"error")+" @"+(e.lineno||"?"));if(errs.length>5)errs.shift()});
  function report(){var open=[].slice.call(document.querySelectorAll(".ov.on")).map(function(o){return o.id}),top=document.querySelector(".ov.on:last-of-type")||null,box=open.length?document.getElementById(open[open.length-1]):null,tx=((box||document.body).innerText||"").replace(/\n{3,}/g,"\n\n").slice(0,2500);
-  return"SongTrak screen report\nVersion: "+($("ver")?$("ver").textContent:"?")+"\nBrowser: "+navigator.userAgent+"\nWindow: "+innerWidth+"x"+innerHeight+" at "+(window.devicePixelRatio||1)+"x\nBody classes: "+(document.body.className||"none")+"\nOpen dialogs: "+(open.join(", ")||"none")+"\nSong: "+(typeof cur!="undefined"&&cur?cur.title:"none")+"\nRecent errors: "+(errs.join(" | ")||"none")+"\n\nVisible text:\n"+tx}
+  return"SongTrakFS screen report\nVersion: "+($("ver")?$("ver").textContent:"?")+"\nBrowser: "+navigator.userAgent+"\nWindow: "+innerWidth+"x"+innerHeight+" at "+(window.devicePixelRatio||1)+"x\nBody classes: "+(document.body.className||"none")+"\nOpen dialogs: "+(open.join(", ")||"none")+"\nSong: "+(typeof cur!="undefined"&&cur?cur.title:"none")+"\nRecent errors: "+(errs.join(" | ")||"none")+"\n\nVisible text:\n"+tx}
  function png(){return new Promise(function(res,rej){try{var w=innerWidth,h=innerHeight,c=document.documentElement.cloneNode(true);[].slice.call(c.querySelectorAll("script")).forEach(function(n){n.remove()});
   var src=[].slice.call(document.querySelectorAll("textarea,input,select")),dst=[].slice.call(c.querySelectorAll("textarea,input,select"));src.forEach(function(n,i){if(dst[i]){if(n.tagName=="TEXTAREA")dst[i].textContent=n.value;else dst[i].setAttribute("value",n.value)}});
   var b=c.querySelector("body");if(b)b.style.cssText+=";margin:0;width:"+w+"px;height:"+h+"px;overflow:hidden";
@@ -4272,7 +4272,7 @@ document.addEventListener("touchend",function(e){var s=t0;t0=null;if(!s||!e.chan
 (function(){var B=document.body;function want(){var c=B.classList;if(c.contains("playing"))return true;if(c.contains("editing")||c.contains("managing"))return false;return !!cur||innerWidth>=760}
  function sync(){var w=want(),h=B.classList.contains("dr");if(w===h)return;if(w)B.classList.add("dr");else{B.classList.remove("dr");try{if(window.__drCloseAll)window.__drCloseAll()}catch(e){}}}
  sync();setInterval(sync,250);window.addEventListener("resize",sync)})();
-/* v3.187 keep the screen awake while SongTrak is open (Wake Lock, plus a hidden looping video where iOS ignores it) */
+/* v3.187 keep the screen awake while SongTrakFS is open (Wake Lock, plus a hidden looping video where iOS ignores it) */
 (function(){var K="songtrak-awake",lock=null,vid=null,meth="",V="AAAAIGZ0eXBpc29tAAACAGlzb21pc28yYXZjMW1wNDEAAANCbW9vdgAAAGxtdmhkAAAAAAAAAAAAAAAAAAAD6AAAB9AAAQAAAQAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAmx0cmFrAAAAXHRraGQAAAADAAAAAAAAAAAAAAABAAAAAAAAB9AAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAABAAAAAAEAAAABAAAAAAAAkZWR0cwAAABxlbHN0AAAAAAAAAAEAAAfQAAAAAAABAAAAAAHkbWRpYQAAACBtZGhkAAAAAAAAAAAAAAAAAABAAAAAgABVxAAAAAAALWhkbHIAAAAAAAAAAHZpZGUAAAAAAAAAAAAAAABWaWRlb0hhbmRsZXIAAAABj21pbmYAAAAUdm1oZAAAAAEAAAAAAAAAAAAAACRkaW5mAAAAHGRyZWYAAAAAAAAAAQAAAAx1cmwgAAAAAQAAAU9zdGJsAAAAt3N0c2QAAAAAAAAAAQAAAKdhdmMxAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAEAAQABIAAAASAAAAAAAAAABFUxhdmM2MC4zMS4xMDIgbGlieDI2NAAAAAAAAAAAAAAAGP//AAAALWF2Y0MBQsAK/+EAFmdCwAraEJsBEAAAAwAQAAADAIDxImoBAARozg/IAAAAEHBhc3AAAAABAAAAAQAAABRidHJ0AAAAAAAAC1wAAAtcAAAAGHN0dHMAAAAAAAAAAQAAAAgAABAAAAAAFHN0c3MAAAAAAAAAAQAAAAEAAAAcc3RzYwAAAAAAAAABAAAAAQAAAAgAAAABAAAANHN0c3oAAAAAAAAAAAAAAAgAAAKRAAAACgAAAAoAAAAKAAAACgAAAAoAAAAKAAAACgAAABRzdGNvAAAAAAAAAAEAAANyAAAAYnVkdGEAAABabWV0YQAAAAAAAAAhaGRscgAAAAAAAAAAbWRpcmFwcGwAAAAAAAAAAAAAAAAtaWxzdAAAACWpdG9vAAAAHWRhdGEAAAABAAAAAExhdmY2MC4xNi4xMDAAAAAIZnJlZQAAAt9tZGF0AAACbwYF//9r3EXpvebZSLeWLNgg2SPu73gyNjQgLSBjb3JlIDE2NCByMzEwOCAzMWUxOWY5IC0gSC4yNjQvTVBFRy00IEFWQyBjb2RlYyAtIENvcHlsZWZ0IDIwMDMtMjAyMyAtIGh0dHA6Ly93d3cudmlkZW9sYW4ub3JnL3gyNjQuaHRtbCAtIG9wdGlvbnM6IGNhYmFjPTAgcmVmPTEgZGVibG9jaz0xOjA6MCBhbmFseXNlPTB4MToweDExMSBtZT1oZXggc3VibWU9MiBwc3k9MSBwc3lfcmQ9MS4wMDowLjAwIG1peGVkX3JlZj0wIG1lX3JhbmdlPTE2IGNocm9tYV9tZT0xIHRyZWxsaXM9MCA4eDhkY3Q9MCBjcW09MCBkZWFkem9uZT0yMSwxMSBmYXN0X3Bza2lwPTEgY2hyb21hX3FwX29mZnNldD0wIHRocmVhZHM9MiBsb29rYWhlYWRfdGhyZWFkcz0xIHNsaWNlZF90aHJlYWRzPTAgbnI9MCBkZWNpbWF0ZT0xIGludGVybGFjZWQ9MCBibHVyYXlfY29tcGF0PTAgY29uc3RyYWluZWRfaW50cmE9MCBiZnJhbWVzPTAgd2VpZ2h0cD0wIGtleWludD0yNTAga2V5aW50X21pbj00IHNjZW5lY3V0PTQwIGludHJhX3JlZnJlc2g9MCByY19sb29rYWhlYWQ9MTAgcmM9Y3JmIG1idHJlZT0xIGNyZj0yMy4wIHFjb21wPTAuNjAgcXBtaW49MCBxcG1heD02OSBxcHN0ZXA9NCBpcF9yYXRpbz0xLjQwIGFxPTE6MS4wMACAAAAAGmWIhAS///8PRQABL78nJyddddddddddddeAAAAABkGaIBLwjAAAAAZBmkAS8IwAAAAGQZpgEvCMAAAABkGagBLwjAAAAAZBmqAS8IwAAAAGQZrAEfCMAAAABkGa4BDwjA==";
  function on(){try{return localStorage.getItem(K)!=="0"}catch(e){return true}}
  function note(){var e=document.getElementById("awakest");if(!e)return;e.textContent=!on()?"Off.":(meth?"Active: "+meth+".":"Not active yet. Tap the screen once.")}
@@ -4533,7 +4533,7 @@ function qb(c){var x=c.x,b=[83,84,1,(c.k=="a"?1:0)|(({actpass:0,active:1,passive
   else if(m=a.match(/^([0-9a-f]{8})-([0-9a-f]{4})-([0-9a-f]{4})-([0-9a-f]{4})-([0-9a-f]{12})\.local$/i)){b.push(6);var h=m.slice(1).join("");for(var k=0;k<32;k+=2)b.push(parseInt(h.substr(k,2),16))}
   else{b.push(0);str(a)}
   b.push(port>>8,port&255)});return b}
-function qbd(b){if(b.length<40||b[0]!=83||b[1]!=84||b[2]!=1)throw Error("not a SongTrak code");var p=4,fl=b[3],i;
+function qbd(b){if(b.length<40||b[0]!=83||b[1]!=84||b[2]!=1)throw Error("not a SongTrakFS code");var p=4,fl=b[3],i;
  function str(){var n=b[p++],t="";for(var i=0;i<n;i++)t+=String.fromCharCode(b[p++]);return t}
  var v=str(),u=str(),pw=str(),f="";for(i=0;i<32;i++)f+=(b[p++]+256).toString(16).slice(1).toUpperCase();
  var n=b[p++],c=[];for(i=0;i<n;i++){var t=b[p++],a;
@@ -4568,12 +4568,12 @@ async function handleCode(c){
  if(J.pm=="add"){if(c.k!="a")throw Error("That is an invitation code, not a reply. Scan the reply shown on the new player's device.");if(!J.inv)throw Error("Tap Add a player again to make a new code.");$("jampmsg").textContent="Connecting…";await J.inv.pc.setRemoteDescription({type:"answer",sdp:unpack(c.x)})}
  else{if(c.k!="o")throw Error("That is a reply code, not an invitation. Scan the code shown on the leader's device.");$("jampmsg").textContent="Making the reply…";var L=newLink();J.jn=L;await L.pc.setRemoteDescription({type:"offer",sdp:unpack(c.x)});await L.pc.setLocalDescription(await L.pc.createAnswer());await gathered(L.pc);var rep={k:"a",x:pack(L.pc.localDescription.sdp),v:VER};$("jamout").hidden=false;$("jamcopy").hidden=false;$("jamout").value=enc(rep);$("jamscan").hidden=true;$("jamp2").hidden=true;
   if(qrShow(rep))$("jamp1").textContent="Show this reply QR code to the leader, who taps Scan their reply.";else $("jamp1").textContent="Send the reply code (under Use text codes instead) to the leader.";$("jampmsg").textContent="Waiting for the leader to scan your reply…"}}
-$("jamgo").onclick=async function(){var raw=$("jamin").value;if(!raw.trim()){$("jampmsg").textContent="Paste a code first.";return}var c;try{c=dec(raw)}catch(e){var q=normCode(raw);$("jampmsg").textContent=(q.length==4&&/^[a-z]+$/.test(q))?"That is the 4-letter invitation code. Type it in Join with an invitation code, higher up. This box needs the long code that starts SONGTRAK-JAM, made by Add a player… on the leader's device.":"That does not look like a SongTrak jam code. Copy the whole long text that starts SONGTRAK-JAM, with nothing added or missing.";return}
+$("jamgo").onclick=async function(){var raw=$("jamin").value;if(!raw.trim()){$("jampmsg").textContent="Paste a code first.";return}var c;try{c=dec(raw)}catch(e){var q=normCode(raw);$("jampmsg").textContent=(q.length==4&&/^[a-z]+$/.test(q))?"That is the 4-letter invitation code. Type it in Join with an invitation code, higher up. This box needs the long code that starts SONGTRAK-JAM, made by Add a player… on the leader's device.":"That does not look like a SongTrakFS jam code. Copy the whole long text that starts SONGTRAK-JAM, with nothing added or missing.";return}
  try{await handleCode(c)}catch(e){$("jampmsg").textContent=e.message}};
 $("jamcopy").onclick=function(){var t=$("jamout");t.select();var ok=false;try{ok=document.execCommand("copy")}catch(e){}try{if(navigator.clipboard)navigator.clipboard.writeText(t.value).then(function(){},function(){})}catch(e){}$("jampmsg").textContent=ok||navigator.clipboard?"Copied.":"Select the code and copy it."};
 $("jamstart").onclick=function(){J.on=true;J.leader=J.me;J.roster=[me()];J.q=1;J.drummer=null;fixDrummer();J.sig="";J.play=-1;J.alive[J.me]=Date.now();J.code=newCode();openRoom(J.code);toast("Jam started. Send the invitation code to the other players.");render()};
 $("jamjoin").onclick=function(){pairUI("join",true)};$("jamgo2").onclick=function(){joinRoom($("jamcode").value)};$("jamrec").onclick=function(){joinRoom(J.code)};$("jamfol").onclick=function(){J.follow=!J.follow;try{send({t:"alive",dr:jdr(),v:Math.round(+$("dvol").value),fo:J.follow?1:0})}catch(e){}J.fol=J.fol||{};J.fol[J.me]=J.follow?1:0;if(!J.follow&&J.drummer==J.me&&J.leader!=J.me&&J.lsong&&window.__drOn&&window.__drOn()&&!J.drEng){J.drEng=true;J.drEngT=Date.now();window.__drSong=J.lsong;try{window.__drRefresh()}catch(e){}drCls()}if(J.follow){var h=J.held,hm=J.heldMode,hp=J.heldPos;J.held=null;J.heldMode=undefined;J.heldPos=undefined;if(h)applySong(h);if(hm!==undefined)applyMode(hm);if(hp!==undefined)setTimeout(function(){applyPos(hp)},300)}render()};
-$("jamsend").onclick=function(){var t="Join my SongTrak jam. Code: "+showCode(J.code),u=inviteLink();if(navigator.share){navigator.share({title:"SongTrak jam",text:t,url:u}).catch(function(){})}else{cpy(t+"\n"+u)}};$("jamcopyc").onclick=function(){cpy(showCode(J.code))};
+$("jamsend").onclick=function(){var t="Join my SongTrakFS jam. Code: "+showCode(J.code),u=inviteLink();if(navigator.share){navigator.share({title:"SongTrakFS jam",text:t,url:u}).catch(function(){})}else{cpy(t+"\n"+u)}};$("jamcopyc").onclick=function(){cpy(showCode(J.code))};
 function cpy(t){var ok=false;try{if(navigator.clipboard)navigator.clipboard.writeText(t).then(function(){rmsg("Copied.")},function(){rmsg("Copy it by hand: "+t)});else rmsg("Copy it by hand: "+t)}catch(e){rmsg("Copy it by hand: "+t)}}
 if(P.c)$("jamcode").value=showCode(P.c);
 var hm=/[#&]jam=([A-Za-z0-9-]+)/.exec(location.hash||"");if(hm&&!J.on){try{history.replaceState(null,"",location.pathname+location.search)}catch(e){}setTimeout(function(){$("jamcode").value=showCode(normCode(hm[1]));$("jamopen").onclick();joinRoom(hm[1]);if(!P.n)$("jamname").focus()},400)}
@@ -4825,14 +4825,14 @@ $$("cdev").onclick=function(){askName()};showName();
 function collect(){var k={};try{for(var i=0;i<localStorage.length;i++){var key=localStorage.key(i);if(inc(key))k[key]=localStorage.getItem(key)}}catch(e){}return k}
 async function build(){if(!nm()&&!await askName())return null;var d=new Date(),p=function(x){return(x<10?"0":"")+x};
  var o={songtrakSettings:1,app:(($$("ver")||{}).textContent||""),at:Date.now(),dev:{id:id,name:nm()},keys:collect()};
- return{text:JSON.stringify(o),name:"SongTrak-settings-"+nm().replace(/[^A-Za-z0-9]+/g,"-").replace(/^-|-$/g,"")+"-"+d.getFullYear()+"-"+p(d.getMonth()+1)+"-"+p(d.getDate())+".json",n:Object.keys(o.keys).length}}
+ return{text:JSON.stringify(o),name:"SongTrakFS-settings-"+nm().replace(/[^A-Za-z0-9]+/g,"-").replace(/^-|-$/g,"")+"-"+d.getFullYear()+"-"+p(d.getMonth()+1)+"-"+p(d.getDate())+".json",n:Object.keys(o.keys).length}}
 $$("csetsave").onclick=async function(){try{var b=await build();if(!b)return;var file=new File([b.text],b.name,{type:"application/json"});
  if(typeof TOUCH!="undefined"&&TOUCH&&navigator.canShare&&navigator.canShare({files:[file]})){try{await navigator.share({files:[file]})}catch(e){if(e&&e.name=="AbortError"){alog("file","Save settings file","cancelled in the share sheet");cst("Save cancelled.");return}throw e}alog("file","Save settings file","shared "+b.name+", "+b.n+" items");cst("Settings file shared: "+b.name+" ("+b.n+" items). Choose a folder in the list, ideally the same one as your backup.");return}
  var a=document.createElement("a");a.href=URL.createObjectURL(file);a.download=b.name;document.body.appendChild(a);a.click();alog("file","Save settings file","downloaded "+b.name+", "+b.n+" items");setTimeout(function(){a.remove();URL.revokeObjectURL(a.href)},2000);cst("Settings saved as "+b.name+" ("+b.n+" items). If it went to Downloads, move it next to your backup file.")}catch(e){alog("file","Save settings file","FAILED: "+(e&&e.message||e));cst("Saving settings failed: "+(e&&e.message||"unknown error"))}};
 $$("csetcopy").onclick=async function(){try{var b=await build();if(!b)return;try{await navigator.clipboard.writeText(b.text);alog("file","Copy settings as text",b.n+" items");cst("Settings copied as text ("+b.n+" items). Paste it with Paste songs from text on another device.")}catch(e){await ask("Select all and copy this text.",{text:b.text,edit:true,ok:"Done",noCancel:true})}}catch(e){cst("Copy failed: "+(e&&e.message||"unknown error"))}};
 $$("csetload").onclick=function(){$$("cfile").removeAttribute("accept");$$("cloud").classList.remove("on");$$("cfile").click()};
 function is(t){return/"songtrakSettings"\s*:\s*1/.test(String(t).slice(0,300))}
-async function run(txt,name){var o;try{o=JSON.parse(txt);if(!o||o.songtrakSettings!==1||!o.keys||typeof o.keys!="object")throw 0}catch(e){cst("That isn't a SongTrak settings file.");return false}
+async function run(txt,name){var o;try{o=JSON.parse(txt);if(!o||o.songtrakSettings!==1||!o.keys||typeof o.keys!="object")throw 0}catch(e){cst("That isn't a SongTrakFS settings file.");return false}
  var keys={};Object.keys(o.keys).forEach(function(k){if(inc(k)&&typeof o.keys[k]=="string")keys[k]=o.keys[k]});var n=Object.keys(keys).length;
  if(!n){cst("That settings file has nothing to restore.");return false}
  var same=o.dev&&o.dev.id===id,from=(o.dev&&o.dev.name)||"an unnamed device";
@@ -4951,7 +4951,7 @@ try{localStorage.removeItem("songtrak-wave")}catch(e){}
 </script>
 <script>
 // STORE-BEGIN
-/* SongTrakFS Store (version 1, no Firebase yet). Pure logic, no DOM.
+/* SongTrakFSFS Store (version 1, no Firebase yet). Pure logic, no DOM.
  * Turns the library { songs, lists, pats, fsets, uname } into documents, one per item:
  *   songs/{id}, setlists/{id}, patterns/{id}, fillsets/{id}, meta/profile
  * Each document is { col, id, seq, json }. seq keeps order. Only changed documents are written.
@@ -5089,7 +5089,7 @@ function memoryBackend(initial){
 
 return{open:open,commit:commit,importAll:importAll,applyRemote:applyRemote,memoryBackend:memoryBackend,_docsOf:docsOf,_libOf:libOf,_last:function(){return last}};
 })();
-/* SongTrakFS: the Store is the main copy from v0.3. Browser storage (cc2) is kept as a backup.
+/* SongTrakFSFS: the Store is the main copy from v0.3. Browser storage (cc2) is kept as a backup.
    At start the Store is read; the copy saved more recently is used, and the other is brought up to date. */
 function idbBackend(){
   var dbp=null;
@@ -5103,25 +5103,28 @@ var SHADOW=false,shadowP=Promise.resolve();
 function libNow(){return{songs:songs,lists:lists,pats:pats,fsets:fsets,uname:uname,at:at}}
 function bootDone(){var b=document.getElementById("boot");if(b)b.remove()}
 function storeBoot(){
-  var done=false,timer=setTimeout(function(){if(!done){done=true;alog("storage","Store did not answer in 8 seconds","kept the browser copy");bootDone()}},8000);
-  function finish(){if(!done){done=true;clearTimeout(timer);bootDone()}}
-  function fail(e){SHADOW=false;alog("storage","Store copy failed",e&&e.message||e);finish()}
+  var state="wait";            /* wait: the Store is read at start; late: the 8 seconds ran out first */
+  var timer=setTimeout(function(){if(state=="wait"){state="late";alog("storage","Store did not answer in 8 seconds","browser copy shown; the Store is checked when it answers");bootDone()}},8000);
+  function fail(e){SHADOW=false;alog("storage","Store copy failed",e&&e.message||e);if(state=="wait"){state="done";clearTimeout(timer);bootDone()}}
+  /* put the Store's library on screen */
+  function showStore(s){var c=cleanLib({songs:s.songs,lists:s.lists,pats:s.pats,fsets:s.fsets});songs=c.songs;lists=c.lists;pats=c.pats;fsets=c.fsets;uname=s.uname||"";at=s.at;putMain(at,snap());cur=byId(hist[hp])||songs[0]||null;draw();renderList();alog("storage","Library loaded from the Store",songs.length+" songs")}
+  /* make the Store equal to the browser copy */
+  function storeFromBrowser(){return Store.importAll(libNow()).then(function(r){SHADOW=true;alog("storage","Store copy brought up to date",r.set+" written, "+r.del+" removed")})}
   try{
     if(!window.indexedDB)throw new Error("IndexedDB is not available");
     Store.open(idbBackend()).then(function(s){
-      SHADOW=true;
-      if(typeof s.at=="number"&&s.at>=(at||0)){
-        /* the Store copy is at least as recent: load it */
-        var c=cleanLib({songs:s.songs,lists:s.lists,pats:s.pats,fsets:s.fsets});
-        songs=c.songs;lists=c.lists;pats=c.pats;fsets=c.fsets;uname=s.uname||"";at=s.at;
-        putMain(at,snap());
-        cur=byId(hist[hp])||songs[0]||null;draw();renderList();
-        alog("storage","Library loaded from the Store",songs.length+" songs");
-        finish();
-      }else{
-        /* the browser copy is more recent, or the Store is empty: the Store takes it */
-        return Store.importAll(libNow()).then(function(r){alog("storage",typeof s.at=="number"?"Store copy brought up to date":"Store copy created",r.set+" written, "+r.del+" removed");finish()});
+      var storeNewer=typeof s.at=="number"&&s.at>(at||0);
+      if(state=="late"){
+        /* the Store answered after the 8 seconds: the browser copy is already on screen, so ask before changing it */
+        if(!storeNewer)return storeFromBrowser();
+        SHADOW=false;
+        return ask("The library saved in the database is newer than the copy on screen. Load the newer copy? Cancel keeps the copy on screen, and it replaces the newer copy in the database.",{ok:"Load the newer copy"}).then(function(yes){
+          if(yes){showStore(s);SHADOW=true}else return storeFromBrowser();
+        });
       }
+      clearTimeout(timer);state="done";
+      if(storeNewer){showStore(s);SHADOW=true;bootDone()}
+      else return storeFromBrowser().then(bootDone);
     }).catch(fail);
   }catch(e){fail(e)}
 }

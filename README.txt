@@ -1,8 +1,8 @@
-SongTrak standalone web app
+SongTrakFS standalone web app
 ===========================
 Files: index.html, manifest.webmanifest, sw.js, icon-180.png, icon-192.png, icon-512.png
 Upload ALL files together to the same folder of any HTTPS web host (GitHub Pages, Netlify, Cloudflare Pages, your own site).
-Open the address in Safari on iPad, tap Share > Add to Home Screen, then launch SongTrak from the new icon. It runs full screen and works offline after the first visit.
+Open the address in Safari on iPad, tap Share > Add to Home Screen, then launch SongTrakFS from the new icon. It runs full screen and works offline after the first visit.
 
 Differences from the Claude-hosted version:
 - Each person's library is stored in that browser on that device.
