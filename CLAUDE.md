@@ -14,7 +14,9 @@ SongTrakFS is the Firebase version of SongTrak (a single-file web app for guitar
 - Each song, setlist, pattern and fill set is one Firestore document. Song sheets must stay under 900 KB.
 - Conflicts: last write wins per document, using server timestamps.
 - Offline: the app works offline and syncs later (Firestore offline persistence).
-- Remove the old `claude.use("db")` sync and its chunking code when the Store replaces it.
+- Remove the old `claude.use("db")` sync and its chunking code when the Store replaces it (done in v0.2).
+- From v0.3 the Store (IndexedDB `songtrakfs-store`) is the main copy. At start the newer of the Store and browser storage (`cc2`) is used, and the other is brought up to date. Browser storage is kept as a backup. The profile document holds the save time (`at`).
+- Browser tests: `tests/shadow-copy-test.py` and `tests/startup-browser-test.py` (the second needs your own library file, which is never stored in the repo).
 
 ## Conventions
 - Commit and push straight to `main` (owner's preference). Do not open a pull request for each change.

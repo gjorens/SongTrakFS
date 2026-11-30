@@ -120,3 +120,15 @@ test("large commits are sent in batches of 500", async()=>{
   await S.commit(lib({songs:songs,lists:[]}));
   assert.deepEqual(sizes,[500,500,201]);   // 1200 songs + profile = 1201 writes
 });
+
+test("the save time (at) survives a round trip and is absent when not given", async()=>{
+  const S=freshStore();const b=S.memoryBackend();
+  await S.open(b);
+  await S.commit(lib({at:1795841068511}));
+  const back=await freshStore().open(b);
+  assert.equal(back.at,1795841068511);
+  const S2=freshStore();const b2=S2.memoryBackend();
+  await S2.open(b2);await S2.commit(lib());
+  const back2=await freshStore().open(b2);
+  assert.equal("at" in back2,false);
+});
