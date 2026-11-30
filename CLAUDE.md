@@ -21,7 +21,7 @@ SongTrakFS is the Firebase version of SongTrak (a single-file web app for guitar
 - Storage keys: prefix every new localStorage key and IndexedDB name with `songtrakfs-`. Do not reuse SongTrak's `songtrak-` or `cc-` keys.
 - Service worker cache name: `songtrakfs-vN`. Bump it whenever `index.html` changes.
 - Show the version beside the app name (`<small id="ver">`), and bump it on every change.
-- Run `node --test tests/` before every commit once tests exist.
+- Run `./check.sh` and `node --test tests/store.test.js` before every commit.
 - Edit `index.html` with small, exact replacements and check that the script still parses.
 - After any change that touches the Store, check that a `{at, j}` library file still imports and exports.
 

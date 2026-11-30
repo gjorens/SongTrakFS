@@ -6,7 +6,7 @@ cd "$(dirname "$0")" || exit 1
 fail(){ echo "CHECK FAILED: $1"; exit 1; }
 [ -s sw.js ] || fail "sw.js is empty"
 [ "$(wc -c < sw.js)" -gt 300 ] || fail "sw.js is suspiciously small"
-grep -q 'const C="songtrak-v[0-9]*"' sw.js || fail "sw.js has no songtrak-vN cache name"
+grep -q 'const C="songtrakfs-v[0-9]*"' sw.js || fail "sw.js has no songtrakfs-vN cache name"
 grep -q 'addEventListener("fetch"' sw.js || fail "sw.js has no fetch handler"
 grep -q 'id="ver"[^>]*>v[0-9][0-9.]* ' index.html || fail "version string missing in index.html"
 node --check sw.js || fail "sw.js does not parse"
